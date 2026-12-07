@@ -32,7 +32,7 @@ testées dans cet ordre (une seule sous-classe par compte) :
                              contact réel depuis → Résilié probable
   7 Prospect perdu           jamais de police ; opportunités / devis tous
                              perdus (Pas signé…), aucun en cours
-                             → Disqualifiie probable
+                             → Disqualifié probable
   8 Prospect en cours        jamais de police ; opportunité ou devis OUVERT
                              → En négociation
   9 Pas de contact réel depuis 24 mois, ni police (règle du 30.11) :
@@ -94,7 +94,7 @@ SOUS_CLASSES = [
     ("Ex-client suivi", "ex_suivis", "Actif (suivi en cours)"),
     ("Ex-client recontacté", "ex_recontactes", "À revoir"),
     ("Ex-client résilié", "ex_resilies", "Résilié"),
-    ("Prospect perdu", "prospects_perdus", "Disqualifiie"),
+    ("Prospect perdu", "prospects_perdus", "Disqualifié"),
     ("Prospect en cours", "prospects_en_cours", "En négociation"),
     ("Suivi planifié", "suivi_planifie", "Actif (suivi planifié)"),
     ("Suivi en retard", "suivi_en_retard", "Campagne suivis en retard"),
