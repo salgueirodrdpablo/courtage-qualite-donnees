@@ -1,0 +1,31 @@
+ordre;motif;type;commentaire
+# Nom de fichier → type de document. Première ligne qui correspond (mots du
+# motif tous présents dans le nom, casse/accents/ordre ignorés). Versionné :
+# aucune donnée client. À compléter avec les « Non classé » fréquents.
+10;resiliation;Résiliation;
+11;resilie;Résiliation;
+12;kundigung;Résiliation;
+20;mandat;Mandat de courtage;conformité : à avoir pour chaque client
+21;procuration;Mandat de courtage;
+22;vollmacht;Mandat de courtage;
+30;offre;Offre;
+31;offerte;Offre;
+32;proposition;Proposition;
+33;antrag;Proposition;
+40;avenant;Avenant;
+41;police;Police;
+42;polices;Police;
+43;contrat;Police;
+44;certificat;Police;certificat d'assurance
+45;attestation;Attestation;
+50;sinistre;Sinistre;
+51;schaden;Sinistre;
+60;facture;Facture;
+61;rechnung;Facture;
+62;decompte;Facture;
+70;passeport;Pièce d'identité;donnée sensible
+71;identite;Pièce d'identité;
+72;id;Pièce d'identité;
+73;permis;Pièce d'identité;
+80;lpp;Prévoyance;
+81;3a;Prévoyance;

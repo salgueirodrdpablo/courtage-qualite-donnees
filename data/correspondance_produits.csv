@@ -1,0 +1,49 @@
+# Produit__c -> famille d'equipement. Mots-cles : sans casse, sans accents,
+# ordre des mots libre ; la PREMIERE regle qui correspond l'emporte (les plus
+# precises d'abord). code = nom court de la colonne a_<code> dans dim_client.
+# Famille "A qualifier" : comptee dans les polices, PAS dans nb_familles.
+ordre;motif;famille;code;univers;commentaire
+10;protection juridique combinee privee pro;Protection juridique;pj;Privé;PJ privée + pro : couvre le privé
+20;protection juridique pro;Entreprise · RC & choses;ent_rc;Entreprise;
+30;protection juridique;Protection juridique;pj;Privé;privée, combinée, circulation
+40;rc pro;Entreprise · RC & choses;ent_rc;Entreprise;
+50;rc immeuble;Propriété & logement;propriete;Privé;
+60;menage;Ménage & RC privée;menage;Privé;RC Ménage, Ménage
+70;rc privee;Ménage & RC privée;menage;Privé;
+80;objets valeur;Ménage & RC privée;menage;Privé;
+90;lamal;Santé de base (LAMal);lamal;Privé;
+100;lca;Santé complémentaire (LCA);lca;Privé;
+110;voiture;Véhicules;vehicule;Privé;
+120;moto;Véhicules;vehicule;Privé;Moto/Scooter
+130;velo;Véhicules;vehicule;Privé;Vélo électrique
+140;bateau;Véhicules;vehicule;Privé;
+150;libre passage;Vie & risque (3b);vie;Privé;LPP Libre Passage : avoir privé, pas une LPP d'entreprise
+160;lpp;Entreprise · personnel;ent_personnel;Entreprise;
+170;3a;Prévoyance 3a;3a;Privé;Vie 3A et 3A bancaire
+180;3b;Vie & risque (3b);vie;Privé;
+190;risque pur;Vie & risque (3b);vie;Privé;
+200;rente invalidite;Vie & risque (3b);vie;Privé;
+210;laac;Entreprise · personnel;ent_personnel;Entreprise;
+220;laa;Entreprise · personnel;ent_personnel;Entreprise;
+230;perte gain;Entreprise · personnel;ent_personnel;Entreprise;y compris médecin, employés, combinées
+240;pme;Entreprise · RC & choses;ent_rc;Entreprise;
+250;commerce;Entreprise · RC & choses;ent_rc;Entreprise;y compris All Risk
+260;cyber;Entreprise · RC & choses;ent_rc;Entreprise;
+270;transport;Entreprise · RC & choses;ent_rc;Entreprise;
+280;chose professionnelle;Entreprise · RC & choses;ent_rc;Entreprise;
+290;pex;Entreprise · RC & choses;ent_rc;Entreprise;À CONFIRMER : perte d'exploitation ?
+300;batiment;Propriété & logement;propriete;Privé;Bâtiment, Garantie bâtiment
+310;loyer;Propriété & logement;propriete;Privé;Garantie de loyer
+320;cautionnement;Propriété & logement;propriete;Privé;À CONFIRMER : caution de loyer ?
+330;hypotheque;Propriété & logement;propriete;Privé;
+340;immobilier;Propriété & logement;propriete;Privé;
+350;construction;Propriété & logement;propriete;Privé;travaux, crédit de construction
+360;maitre ouvrage;Propriété & logement;propriete;Privé;
+370;tcmo;Propriété & logement;propriete;Privé;
+380;voyages;Voyage & animaux;voyage;Privé;
+390;voyage;Voyage & animaux;voyage;Privé;
+400;animaux;Voyage & animaux;voyage;Privé;
+410;balsamique;Placements;placement;Privé;placement vendu par la maison (validé le 29.10)
+420;whisky;Placements;placement;Privé;placement vendu par la maison (validé le 29.10)
+430;rhum;Placements;placement;Privé;placement vendu par la maison (validé le 29.10)
+920;inconnu;À qualifier;;;Produit inconnu

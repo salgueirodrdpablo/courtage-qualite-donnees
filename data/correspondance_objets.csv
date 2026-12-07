@@ -1,0 +1,48 @@
+ordre;motif;categorie;priorite;commentaire
+# Objet de tâche → catégorie → priorité. La PREMIÈRE ligne dont tous les mots
+# sont dans l'objet l'emporte (casse, accents, ponctuation et ordre ignorés) :
+# du plus spécifique au plus général. Versionné : aucune donnée client.
+# Priorités validées le 27.10 : P0 note à sortir des tâches · P1 urgent ·
+# P2 à planifier · P3 de fond.
+10;client non suivi depuis 1 an;Relance automatique;P3;créée en masse le 05.05.2026 par l'utilisateur technique
+20;ne pas contacter;Note (pas une tâche);P0;l'information appartient au statut du compte
+21;ne plus contacter;Note (pas une tâche);P0;
+22;donnees fausses;Note (pas une tâche);P0;à reporter sur le compte (coordonnées)
+23;donnees obsoletes;Note (pas une tâche);P0;
+24;numero pas valable;Note (pas une tâche);P0;
+25;numero pas valide;Note (pas une tâche);P0;
+26;paiement;Paiement / rappel de prime;P1;risque de suspension de couverture (ajouté le 28.10)
+27;call missed;Appel manqué;P1;tâche créée par la téléphonie : objet avec numéro ou nom, donnée personnelle
+28;voicemail;Appel manqué;P1;message vocal de la téléphonie (« Voicemail from … ») : même traitement que l'appel manqué (ajouté le 11.11)
+29;voice mail;Appel manqué;P1;variante en deux mots (ajouté le 11.11)
+30;lamal;LAMal / LCA;P1;délai de changement au 30.11
+31;lca;LAMal / LCA;P1;
+40;controle reception;Contrôle back-office;P1;
+41;retour signatures;Contrôle back-office;P1;
+42;retour signature;Contrôle back-office;P1;
+43;controle qualite;Contrôle back-office;P1;« Contrôle de qualité »
+44;offre;Offre en cours;P2;faire, envoyer ou attendre une offre (ajouté le 28.10)
+45;offres;Offre en cours;P2;
+46;attente;Attente client ou compagnie;P2;documents, fiche (ajouté le 28.10)
+47;attendre;Attente client ou compagnie;P2;
+50;bilan;Suivi ciblé;P2;
+51;conseil;Suivi ciblé;P2;
+52;invest;Suivi ciblé;P2;
+53;3a;Suivi ciblé;P2;
+54;3b;Suivi ciblé;P2;
+55;lpp;Suivi ciblé;P2;
+56;menage;Suivi ciblé;P2;RC Ménage
+57;pro;Suivi ciblé;P2;Suivi Pro
+58;rappeler;Rappel client;P2;(ajouté le 28.10)
+59;recontacter;Rappel client;P2;
+48;relancer;Rappel client;P2;« infos pour relancer »
+60;changement adresse;Administratif;P3;
+61;maj;Administratif;P3;Suivi MAJ
+62;adresse;Administratif;P3;« changer adresse dans SF »
+65;congres;Événement;P3;congrès (SSMIG…), souvent déjà passé
+70;suivi;Suivi général;P3;Suivi Général, annuel, 12 mois…
+71;appel;Suivi général;P3;
+72;fixer;Suivi général;P3;Fixer suivi, Refixer suivi (après bilan et conseil)
+73;refixer;Suivi général;P3;
+74;faire point;Suivi général;P3;« faire le point avec … »
+75;situation;Suivi général;P3;« voir situation »

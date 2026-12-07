@@ -1,0 +1,85 @@
+valeur;compagnie;commentaire
+# Une ligne par valeur de Supplier__c, abréviation ou variante → groupe.
+# Le groupe « (test) » marque des données de test : exclues des indicateurs.
+Allianz;Allianz;
+Allianz BS & Associés;Allianz;
+Allianz FMCH;Allianz;
+CAP Allianz;Allianz;CAP Protection Juridique, filiale d'Allianz Suisse (validé le 27.10)
+Elvia;Allianz;marque voyage du groupe (validé le 27.10)
+Axa-Winterthur Chose;AXA;
+Axa-Winterthur Vie;AXA;
+Axa-Arag;AXA;protection juridique AXA-ARAG (validé le 27.10)
+AXA;AXA;
+Baloise FMCH;Bâloise;
+Bâloise Assurance;Bâloise;
+Bâloise Bank SoBa;Bâloise;
+Groupe Mutuel Argos;Groupe Mutuel;
+Groupe Mutuel BS&Associés;Groupe Mutuel;
+Groupe Mutuel Maladie;Groupe Mutuel;
+Groupe Mutuel Vie;Groupe Mutuel;
+Groupe Mutuel;Groupe Mutuel;
+GM;Groupe Mutuel;
+Helsana;Helsana;
+Helsana Argos;Helsana;
+Helsana BS&Associés;Helsana;
+Helvetia Non-Vie;Helvetia;
+Helvetia Vie;Helvetia;
+Helvetia;Helvetia;
+Lloyds;Lloyd's;
+Loyds;Lloyd's;faute de frappe dans l'enregistrement source du Flow
+Lloyd's;Lloyd's;
+SWICA FMCH;Swica;
+SWICA Medigest;Swica;
+Swica;Swica;
+Smile Direct;Smile;
+Smile;Smile;
+Swiss Life;Swiss Life;
+SwissLife;Swiss Life;
+Zurich;Zurich;
+Zurich Argos;Zurich;
+VA;Vaudoise;abréviation de Vaudoise Assurances (validé le 27.10)
+Vaudoise Assurances;Vaudoise;
+Vaudoise;Vaudoise;
+Mobilière;Mobilière;
+FirstCaution;FirstCaution;
+Raiffeisen;Raiffeisen;
+VIAC;VIAC;
+BCV;BCV;
+Swiss Assureur (SAMPLE);(test);donnée de test : donnee_test = 1 dans fait_police (validé le 27.10)
+# Compagnies à entité unique : la valeur est son propre groupe
+Aromed;Aromed;
+Assura;Assura;
+Atupri;Atupri;
+Automate;Automate;
+Baerg Marti;Baerg Marti;
+Beyond Barrel;Beyond Barrel;
+CCAP;CCAP;
+CMMS;CMMS;
+CSS;CSS;
+Chubb Assurances;Chubb Assurances;
+Concordia;Concordia;
+Dextra;Dextra;
+EGK;EGK;
+Fortuna;Fortuna;
+Generali;Generali;
+Innova;Innova;
+KPT/CPT;KPT/CPT;
+Lemania;Lemania;
+Liechtenstein Life;Liechtenstein Life;
+MFM;MFM;
+Opsion;Opsion;
+Orion;Orion;
+PAT BVG;PAT BVG;
+Pax;Pax;
+Profmed;Profmed;
+Protekta;Protekta;
+Rentes Genevoises;Rentes Genevoises;
+Retraites Populaires;Retraites Populaires;
+Sanitas;Sanitas;
+Sympany;Sympany;
+The Alpinist;The Alpinist;
+Tikall;Tikall;
+UBS;UBS;
+VSM Medigest;VSM Medigest;
+Visana;Visana;
+CAP BS&Associés;Allianz;CAP Protection Juridique, filiale d'Allianz Suisse (validé le 27.10)

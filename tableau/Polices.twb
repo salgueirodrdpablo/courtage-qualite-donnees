@@ -1,0 +1,2743 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0819.2015                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='0b694d089e03e1950b011625237fb05623142d514816ae54efebcd2698fc7659' _.fcp.WorkbookFingerprinting.true...creator-author-id='0b694d089e03e1950b011625237fb05623142d514816ae54efebcd2698fc7659' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='120747abaa2f5f1076d80e36e2b60eb80ba1e457315103226db9136e48970845' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='120747abaa2f5f1076d80e36e2b60eb80ba1e457315103226db9136e48970845' original-version='18.1' source-build='2026.2.2 (20262.26.0819.2015)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='fait_police+ (modele_etoile)' inline='true' name='federated.1jxd9h211l1wml15kwnyx1tgcpec' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='modele_etoile' name='excel-direct.1o3ey5n13q43m51fz2fzv1ombsq9'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='../reports/modele/modele_etoile.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation type='collection'>
+          <relation connection='excel-direct.1o3ey5n13q43m51fz2fzv1ombsq9' name='fait_police' table='[fait_police$]' type='table'>
+            <columns gridOrigin='A1:AD10001:no:A1:AD10001:0' header='yes' outcome='2'>
+              <column datatype='string' name='police_cle' ordinal='0' />
+              <column datatype='string' name='nom_police' ordinal='1' />
+              <column datatype='string' name='client_cle' ordinal='2' />
+              <column datatype='string' name='courtier_cle' ordinal='3' />
+              <column datatype='integer' name='compagnie_cle' ordinal='4' />
+              <column datatype='string' name='fournisseur' ordinal='5' />
+              <column datatype='string' name='source_compagnie' ordinal='6' />
+              <column datatype='string' name='statut' ordinal='7' />
+              <column datatype='integer' name='en_cours' ordinal='8' />
+              <column datatype='string' name='type_assurance' ordinal='9' />
+              <column datatype='string' name='produit' ordinal='10' />
+              <column datatype='integer' name='interne' ordinal='11' />
+              <column datatype='integer' name='police_evaluee' ordinal='12' />
+              <column datatype='integer' name='donnee_test' ordinal='13' />
+              <column datatype='integer' name='date_debut_cle' ordinal='14' />
+              <column datatype='integer' name='date_fin_cle' ordinal='15' />
+              <column datatype='integer' name='echeance_origine_cle' ordinal='16' />
+              <column datatype='integer' name='echeance_recalculee_cle' ordinal='17' />
+              <column datatype='integer' name='echeance_estimee' ordinal='18' />
+              <column datatype='integer' name='date_creation_cle' ordinal='19' />
+              <column datatype='string' name='date_debut' ordinal='20' />
+              <column datatype='string' name='date_fin' ordinal='21' />
+              <column datatype='string' name='echeance_origine' ordinal='22' />
+              <column datatype='string' name='echeance_recalculee' ordinal='23' />
+              <column datatype='string' name='date_creation' ordinal='24' />
+              <column datatype='integer' name='q02' ordinal='25' />
+              <column datatype='integer' name='q03' ordinal='26' />
+              <column datatype='integer' name='q08' ordinal='27' />
+              <column datatype='integer' name='q09' ordinal='28' />
+              <column datatype='integer' name='q14' ordinal='29' />
+            </columns>
+          </relation>
+          <relation connection='excel-direct.1o3ey5n13q43m51fz2fzv1ombsq9' name='dim_client' table='[dim_client$]' type='table'>
+            <columns gridOrigin='A1:N9346:no:A1:N9346:0' header='yes' outcome='2'>
+              <column datatype='string' name='client_cle' ordinal='0' />
+              <column datatype='string' name='nom' ordinal='1' />
+              <column datatype='string' name='type_client' ordinal='2' />
+              <column datatype='string' name='statut' ordinal='3' />
+              <column datatype='string' name='canal' ordinal='4' />
+              <column datatype='string' name='courtier_cle' ordinal='5' />
+              <column datatype='integer' name='date_creation_cle' ordinal='6' />
+              <column datatype='integer' name='compte_reel' ordinal='7' />
+              <column datatype='integer' name='dans_perimetre' ordinal='8' />
+              <column datatype='integer' name='q01' ordinal='9' />
+              <column datatype='integer' name='q05' ordinal='10' />
+              <column datatype='integer' name='q07' ordinal='11' />
+              <column datatype='integer' name='q11' ordinal='12' />
+              <column datatype='integer' name='q12' ordinal='13' />
+            </columns>
+          </relation>
+          <relation connection='excel-direct.1o3ey5n13q43m51fz2fzv1ombsq9' name='dim_compagnie' table='[dim_compagnie$]' type='table'>
+            <columns gridOrigin='A1:B55:no:A1:B55:0' header='yes' outcome='6'>
+              <column datatype='integer' name='compagnie_cle' ordinal='0' />
+              <column datatype='string' name='compagnie' ordinal='1' />
+            </columns>
+          </relation>
+          <relation connection='excel-direct.1o3ey5n13q43m51fz2fzv1ombsq9' name='dim_courtier' table='[dim_courtier$]' type='table'>
+            <columns gridOrigin='A1:C76:no:A1:C76:0' header='yes' outcome='2'>
+              <column datatype='string' name='courtier_cle' ordinal='0' />
+              <column datatype='string' name='nom' ordinal='1' />
+              <column datatype='integer' name='actif' ordinal='2' />
+            </columns>
+          </relation>
+        </relation>
+        <cols>
+          <map key='[actif]' value='[dim_courtier].[actif]' />
+          <map key='[canal]' value='[dim_client].[canal]' />
+          <map key='[client_cle (dim!client)]' value='[dim_client].[client_cle]' />
+          <map key='[client_cle]' value='[fait_police].[client_cle]' />
+          <map key='[compagnie]' value='[dim_compagnie].[compagnie]' />
+          <map key='[compagnie_cle (dim!compagnie)]' value='[dim_compagnie].[compagnie_cle]' />
+          <map key='[compagnie_cle]' value='[fait_police].[compagnie_cle]' />
+          <map key='[compte_reel]' value='[dim_client].[compte_reel]' />
+          <map key='[courtier_cle (dim!client)]' value='[dim_client].[courtier_cle]' />
+          <map key='[courtier_cle (dim!courtier)]' value='[dim_courtier].[courtier_cle]' />
+          <map key='[courtier_cle]' value='[fait_police].[courtier_cle]' />
+          <map key='[dans_perimetre]' value='[dim_client].[dans_perimetre]' />
+          <map key='[date_creation]' value='[fait_police].[date_creation]' />
+          <map key='[date_creation_cle (dim!client)]' value='[dim_client].[date_creation_cle]' />
+          <map key='[date_creation_cle]' value='[fait_police].[date_creation_cle]' />
+          <map key='[date_debut]' value='[fait_police].[date_debut]' />
+          <map key='[date_debut_cle]' value='[fait_police].[date_debut_cle]' />
+          <map key='[date_fin]' value='[fait_police].[date_fin]' />
+          <map key='[date_fin_cle]' value='[fait_police].[date_fin_cle]' />
+          <map key='[donnee_test]' value='[fait_police].[donnee_test]' />
+          <map key='[echeance_estimee]' value='[fait_police].[echeance_estimee]' />
+          <map key='[echeance_origine]' value='[fait_police].[echeance_origine]' />
+          <map key='[echeance_origine_cle]' value='[fait_police].[echeance_origine_cle]' />
+          <map key='[echeance_recalculee]' value='[fait_police].[echeance_recalculee]' />
+          <map key='[echeance_recalculee_cle]' value='[fait_police].[echeance_recalculee_cle]' />
+          <map key='[en_cours]' value='[fait_police].[en_cours]' />
+          <map key='[fournisseur]' value='[fait_police].[fournisseur]' />
+          <map key='[interne]' value='[fait_police].[interne]' />
+          <map key='[nom (dim!courtier)]' value='[dim_courtier].[nom]' />
+          <map key='[nom]' value='[dim_client].[nom]' />
+          <map key='[nom_police]' value='[fait_police].[nom_police]' />
+          <map key='[police_cle]' value='[fait_police].[police_cle]' />
+          <map key='[police_evaluee]' value='[fait_police].[police_evaluee]' />
+          <map key='[produit]' value='[fait_police].[produit]' />
+          <map key='[q01]' value='[dim_client].[q01]' />
+          <map key='[q02]' value='[fait_police].[q02]' />
+          <map key='[q03]' value='[fait_police].[q03]' />
+          <map key='[q05]' value='[dim_client].[q05]' />
+          <map key='[q07]' value='[dim_client].[q07]' />
+          <map key='[q08]' value='[fait_police].[q08]' />
+          <map key='[q09]' value='[fait_police].[q09]' />
+          <map key='[q11]' value='[dim_client].[q11]' />
+          <map key='[q12]' value='[dim_client].[q12]' />
+          <map key='[q14]' value='[fait_police].[q14]' />
+          <map key='[source_compagnie]' value='[fait_police].[source_compagnie]' />
+          <map key='[statut (dim!client)]' value='[dim_client].[statut]' />
+          <map key='[statut]' value='[fait_police].[statut]' />
+          <map key='[type_assurance]' value='[fait_police].[type_assurance]' />
+          <map key='[type_client]' value='[dim_client].[type_client]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:AD10001:no:A1:AD10001:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[dim_client]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:N9346:no:A1:N9346:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[dim_compagnie]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:B55:no:A1:B55:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[dim_courtier]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:C76:no:A1:C76:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>police_cle</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[police_cle]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>police_cle</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>nom_police</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[nom_police]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>nom_police</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>client_cle</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[client_cle]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>client_cle</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>courtier_cle</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[courtier_cle]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>courtier_cle</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>compagnie_cle</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[compagnie_cle]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>compagnie_cle</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fournisseur</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[fournisseur]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>fournisseur</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>source_compagnie</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[source_compagnie]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>source_compagnie</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>statut</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[statut]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>statut</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>en_cours</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[en_cours]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>en_cours</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>type_assurance</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[type_assurance]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>type_assurance</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>produit</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[produit]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>produit</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>interne</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[interne]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>interne</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>police_evaluee</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[police_evaluee]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>police_evaluee</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>donnee_test</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[donnee_test]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>donnee_test</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date_debut_cle</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[date_debut_cle]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>date_debut_cle</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date_fin_cle</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[date_fin_cle]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>date_fin_cle</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>echeance_origine_cle</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[echeance_origine_cle]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>echeance_origine_cle</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>echeance_recalculee_cle</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[echeance_recalculee_cle]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>echeance_recalculee_cle</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>echeance_estimee</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[echeance_estimee]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>echeance_estimee</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date_creation_cle</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[date_creation_cle]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>date_creation_cle</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date_debut</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[date_debut]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>date_debut</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date_fin</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[date_fin]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>date_fin</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>echeance_origine</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[echeance_origine]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>echeance_origine</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>echeance_recalculee</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[echeance_recalculee]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>echeance_recalculee</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date_creation</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[date_creation]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>date_creation</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>q02</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[q02]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>q02</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>q03</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[q03]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>q03</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>q08</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[q08]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>q08</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>q09</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[q09]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>q09</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>q14</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[q14]</local-name>
+            <parent-name>[fait_police]</parent-name>
+            <remote-alias>q14</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>client_cle</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[client_cle (dim!client)]</local-name>
+            <parent-name>[dim_client]</parent-name>
+            <remote-alias>client_cle</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>nom</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[nom]</local-name>
+            <parent-name>[dim_client]</parent-name>
+            <remote-alias>nom</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>type_client</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[type_client]</local-name>
+            <parent-name>[dim_client]</parent-name>
+            <remote-alias>type_client</remote-alias>
+            <ordinal>32</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>statut</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[statut (dim!client)]</local-name>
+            <parent-name>[dim_client]</parent-name>
+            <remote-alias>statut</remote-alias>
+            <ordinal>33</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>canal</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[canal]</local-name>
+            <parent-name>[dim_client]</parent-name>
+            <remote-alias>canal</remote-alias>
+            <ordinal>34</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>courtier_cle</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[courtier_cle (dim!client)]</local-name>
+            <parent-name>[dim_client]</parent-name>
+            <remote-alias>courtier_cle</remote-alias>
+            <ordinal>35</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date_creation_cle</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[date_creation_cle (dim!client)]</local-name>
+            <parent-name>[dim_client]</parent-name>
+            <remote-alias>date_creation_cle</remote-alias>
+            <ordinal>36</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>compte_reel</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[compte_reel]</local-name>
+            <parent-name>[dim_client]</parent-name>
+            <remote-alias>compte_reel</remote-alias>
+            <ordinal>37</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>dans_perimetre</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[dans_perimetre]</local-name>
+            <parent-name>[dim_client]</parent-name>
+            <remote-alias>dans_perimetre</remote-alias>
+            <ordinal>38</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>q01</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[q01]</local-name>
+            <parent-name>[dim_client]</parent-name>
+            <remote-alias>q01</remote-alias>
+            <ordinal>39</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>q05</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[q05]</local-name>
+            <parent-name>[dim_client]</parent-name>
+            <remote-alias>q05</remote-alias>
+            <ordinal>40</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>q07</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[q07]</local-name>
+            <parent-name>[dim_client]</parent-name>
+            <remote-alias>q07</remote-alias>
+            <ordinal>41</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>q11</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[q11]</local-name>
+            <parent-name>[dim_client]</parent-name>
+            <remote-alias>q11</remote-alias>
+            <ordinal>42</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>q12</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[q12]</local-name>
+            <parent-name>[dim_client]</parent-name>
+            <remote-alias>q12</remote-alias>
+            <ordinal>43</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>compagnie_cle</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[compagnie_cle (dim!compagnie)]</local-name>
+            <parent-name>[dim_compagnie]</parent-name>
+            <remote-alias>compagnie_cle</remote-alias>
+            <ordinal>44</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[dim!compagnie_DAC15B195FD44647B230FD081599B4D8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>compagnie</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[compagnie]</local-name>
+            <parent-name>[dim_compagnie]</parent-name>
+            <remote-alias>compagnie</remote-alias>
+            <ordinal>45</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dim!compagnie_DAC15B195FD44647B230FD081599B4D8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>courtier_cle</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[courtier_cle (dim!courtier)]</local-name>
+            <parent-name>[dim_courtier]</parent-name>
+            <remote-alias>courtier_cle</remote-alias>
+            <ordinal>46</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dim!courtier_F942D74DC05345BCBA545CC1346C2922]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>nom</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[nom (dim!courtier)]</local-name>
+            <parent-name>[dim_courtier]</parent-name>
+            <remote-alias>nom</remote-alias>
+            <ordinal>47</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LFR_RCH_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[dim!courtier_F942D74DC05345BCBA545CC1346C2922]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>actif</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[actif]</local-name>
+            <parent-name>[dim_courtier]</parent-name>
+            <remote-alias>actif</remote-alias>
+            <ordinal>48</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[dim!courtier_F942D74DC05345BCBA545CC1346C2922]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Taux de clients injoignables' datatype='real' name='[Calculation_0675985062367232]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([q01]) / SUM([dans_perimetre])' />
+      </column>
+      <column caption='Police active' datatype='boolean' name='[Calculation_0675985063337985]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='[en_cours] = 1 AND [donnee_test] = 0' />
+      </column>
+      <column caption='Client du périmètre' datatype='boolean' name='[Calculation_0675985063448578]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='[dans_perimetre] = 1' />
+      </column>
+      <column caption='À échoir sous 90 jours' datatype='boolean' name='[Calculation_0675985063489539]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='DATE([echeance_recalculee]) &gt;= TODAY() AND DATE([echeance_recalculee]) &lt;= TODAY() + 90' />
+      </column>
+      <column caption='Polices actives par client' datatype='integer' name='[Calculation_0675985064267780]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='{FIXED [client_cle] : SUM(IF [Calculation_0675985063337985] THEN 1 END)}' />
+      </column>
+      <column caption='Client mono-police' datatype='boolean' name='[Calculation_0675985064333317]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='[Calculation_0675985064267780] = 1' />
+      </column>
+      <column caption='Ancienneté client (mois)' datatype='integer' name='[Calculation_0675985065160710]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='DATEDIFF(&apos;month&apos;, DATE([date_creation]), TODAY())' />
+      </column>
+      <column caption='LOD FIXED' datatype='integer' name='[Calculation_0675985065447431]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='{FIXED [client_cle] : COUNTD([police_cle])}' />
+      </column>
+      <column caption='LOD INCLUDE' datatype='integer' name='[Calculation_0675985065512968]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='{INCLUDE [client_cle] : COUNTD([police_cle])}' />
+      </column>
+      <column aggregation='Attribute' caption='LOD EXCLUDE' datatype='integer' name='[Calculation_0675985065566217]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='{EXCLUDE [compagnie] : COUNTD([police_cle])}' />
+      </column>
+      <column caption='Rang compagnie' datatype='integer' name='[Calculation_0675985075068943]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='INDEX()'>
+          <table-calc ordering-type='Rows' />
+        </calculation>
+      </column>
+      <column caption='dim_client' datatype='table' name='[__tableau_internal_object_id__].[dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62]' role='measure' type='quantitative' />
+      <column caption='dim_compagnie' datatype='table' name='[__tableau_internal_object_id__].[dim!compagnie_DAC15B195FD44647B230FD081599B4D8]' role='measure' type='quantitative' />
+      <column caption='dim_courtier' datatype='table' name='[__tableau_internal_object_id__].[dim!courtier_F942D74DC05345BCBA545CC1346C2922]' role='measure' type='quantitative' />
+      <column caption='fait_police' datatype='table' name='[__tableau_internal_object_id__].[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]' role='measure' type='quantitative' />
+      <column caption='Actif' datatype='integer' name='[actif]' role='measure' type='quantitative' />
+      <column caption='Canal' datatype='string' name='[canal]' role='dimension' type='nominal' />
+      <column caption='Client Cle (Dim!Client)' datatype='string' name='[client_cle (dim!client)]' role='dimension' type='nominal' />
+      <column caption='Client Cle' datatype='string' name='[client_cle]' role='dimension' type='nominal' />
+      <column caption='Compagnie' datatype='string' name='[compagnie]' role='dimension' type='nominal' />
+      <column caption='Compagnie Cle (Dim!Compagnie)' datatype='integer' name='[compagnie_cle (dim!compagnie)]' role='measure' type='quantitative' />
+      <column caption='Compagnie Cle' datatype='integer' name='[compagnie_cle]' role='measure' type='quantitative' />
+      <column caption='Compte Reel' datatype='integer' name='[compte_reel]' role='measure' type='quantitative' />
+      <column caption='Courtier Cle (Dim!Client)' datatype='string' name='[courtier_cle (dim!client)]' role='dimension' type='nominal' />
+      <column caption='Courtier Cle (Dim!Courtier)' datatype='string' name='[courtier_cle (dim!courtier)]' role='dimension' type='nominal' />
+      <column caption='Courtier Cle' datatype='string' name='[courtier_cle]' role='dimension' type='nominal' />
+      <column caption='Dans Perimetre' datatype='integer' name='[dans_perimetre]' role='measure' type='quantitative' />
+      <column caption='Date Creation' datatype='string' name='[date_creation]' role='dimension' type='nominal' />
+      <column caption='Date Creation Cle (Dim!Client)' datatype='integer' name='[date_creation_cle (dim!client)]' role='measure' type='quantitative' />
+      <column caption='Date Creation Cle' datatype='integer' name='[date_creation_cle]' role='measure' type='quantitative' />
+      <column caption='Date Debut' datatype='string' name='[date_debut]' role='dimension' type='nominal' />
+      <column caption='Date Debut Cle' datatype='integer' name='[date_debut_cle]' role='measure' type='quantitative' />
+      <column caption='Date Fin' datatype='string' name='[date_fin]' role='dimension' type='nominal' />
+      <column caption='Date Fin Cle' datatype='integer' name='[date_fin_cle]' role='measure' type='quantitative' />
+      <column caption='Donnee Test' datatype='integer' name='[donnee_test]' role='measure' type='quantitative' />
+      <column caption='Echeance Estimee' datatype='integer' name='[echeance_estimee]' role='measure' type='quantitative' />
+      <column caption='Echeance Origine' datatype='string' name='[echeance_origine]' role='dimension' type='nominal' />
+      <column caption='Echeance Origine Cle' datatype='integer' name='[echeance_origine_cle]' role='measure' type='quantitative' />
+      <column caption='Echeance Recalculee' datatype='string' name='[echeance_recalculee]' role='dimension' type='nominal' />
+      <column caption='Echeance Recalculee Cle' datatype='integer' name='[echeance_recalculee_cle]' role='measure' type='quantitative' />
+      <column caption='En Cours' datatype='integer' name='[en_cours]' role='measure' type='quantitative' />
+      <column caption='Fournisseur' datatype='string' name='[fournisseur]' role='dimension' type='nominal' />
+      <column caption='Interne' datatype='integer' name='[interne]' role='measure' type='quantitative' />
+      <column caption='Nom (Dim!Courtier)' datatype='string' name='[nom (dim!courtier)]' role='dimension' type='nominal' />
+      <column caption='Nom' datatype='string' name='[nom]' role='dimension' type='nominal' />
+      <column caption='Nom Police' datatype='string' name='[nom_police]' role='dimension' type='nominal' />
+      <column caption='Police Cle' datatype='string' name='[police_cle]' role='dimension' type='nominal' />
+      <column caption='Police Evaluee' datatype='integer' name='[police_evaluee]' role='measure' type='quantitative' />
+      <column caption='Produit' datatype='string' name='[produit]' role='dimension' type='nominal' />
+      <column caption='Q01' datatype='integer' name='[q01]' role='measure' type='quantitative' />
+      <column caption='Q02' datatype='integer' name='[q02]' role='measure' type='quantitative' />
+      <column caption='Q03' datatype='integer' name='[q03]' role='measure' type='quantitative' />
+      <column caption='Q05' datatype='integer' name='[q05]' role='measure' type='quantitative' />
+      <column caption='Q07' datatype='integer' name='[q07]' role='measure' type='quantitative' />
+      <column caption='Q08' datatype='integer' name='[q08]' role='measure' type='quantitative' />
+      <column caption='Q09' datatype='integer' name='[q09]' role='measure' type='quantitative' />
+      <column caption='Q11' datatype='integer' name='[q11]' role='measure' type='quantitative' />
+      <column caption='Q12' datatype='integer' name='[q12]' role='measure' type='quantitative' />
+      <column caption='Q14' datatype='integer' name='[q14]' role='measure' type='quantitative' />
+      <column caption='Source Compagnie' datatype='string' name='[source_compagnie]' role='dimension' type='nominal' />
+      <column caption='Statut (Dim!Client)' datatype='string' name='[statut (dim!client)]' role='dimension' type='nominal' />
+      <column caption='Statut' datatype='string' name='[statut]' role='dimension' type='nominal' />
+      <column caption='Type Assurance' datatype='string' name='[type_assurance]' role='dimension' type='nominal' />
+      <column caption='Type Client' datatype='string' name='[type_client]' role='dimension' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Suisse&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='dim_client' id='dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62'>
+            <properties context=''>
+              <relation connection='excel-direct.1o3ey5n13q43m51fz2fzv1ombsq9' name='dim_client' table='[dim_client$]' type='table'>
+                <columns gridOrigin='A1:N9346:no:A1:N9346:0' header='yes' outcome='2'>
+                  <column datatype='string' name='client_cle' ordinal='0' />
+                  <column datatype='string' name='nom' ordinal='1' />
+                  <column datatype='string' name='type_client' ordinal='2' />
+                  <column datatype='string' name='statut' ordinal='3' />
+                  <column datatype='string' name='canal' ordinal='4' />
+                  <column datatype='string' name='courtier_cle' ordinal='5' />
+                  <column datatype='integer' name='date_creation_cle' ordinal='6' />
+                  <column datatype='integer' name='compte_reel' ordinal='7' />
+                  <column datatype='integer' name='dans_perimetre' ordinal='8' />
+                  <column datatype='integer' name='q01' ordinal='9' />
+                  <column datatype='integer' name='q05' ordinal='10' />
+                  <column datatype='integer' name='q07' ordinal='11' />
+                  <column datatype='integer' name='q11' ordinal='12' />
+                  <column datatype='integer' name='q12' ordinal='13' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62' table='[Extract].[dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62]' type='table' />
+            </properties>
+          </object>
+          <object caption='dim_compagnie' id='dim!compagnie_DAC15B195FD44647B230FD081599B4D8'>
+            <properties context=''>
+              <relation connection='excel-direct.1o3ey5n13q43m51fz2fzv1ombsq9' name='dim_compagnie' table='[dim_compagnie$]' type='table'>
+                <columns gridOrigin='A1:B55:no:A1:B55:0' header='yes' outcome='6'>
+                  <column datatype='integer' name='compagnie_cle' ordinal='0' />
+                  <column datatype='string' name='compagnie' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='dim!compagnie_DAC15B195FD44647B230FD081599B4D8' table='[Extract].[dim!compagnie_DAC15B195FD44647B230FD081599B4D8]' type='table' />
+            </properties>
+          </object>
+          <object caption='dim_courtier' id='dim!courtier_F942D74DC05345BCBA545CC1346C2922'>
+            <properties context=''>
+              <relation connection='excel-direct.1o3ey5n13q43m51fz2fzv1ombsq9' name='dim_courtier' table='[dim_courtier$]' type='table'>
+                <columns gridOrigin='A1:C76:no:A1:C76:0' header='yes' outcome='2'>
+                  <column datatype='string' name='courtier_cle' ordinal='0' />
+                  <column datatype='string' name='nom' ordinal='1' />
+                  <column datatype='integer' name='actif' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='dim!courtier_F942D74DC05345BCBA545CC1346C2922' table='[Extract].[dim!courtier_F942D74DC05345BCBA545CC1346C2922]' type='table' />
+            </properties>
+          </object>
+          <object caption='fait_police' id='fait!police_355F95E1FC7F41D2A9FB70F91CE91832'>
+            <properties context=''>
+              <relation connection='excel-direct.1o3ey5n13q43m51fz2fzv1ombsq9' name='fait_police' table='[fait_police$]' type='table'>
+                <columns gridOrigin='A1:AD10001:no:A1:AD10001:0' header='yes' outcome='2'>
+                  <column datatype='string' name='police_cle' ordinal='0' />
+                  <column datatype='string' name='nom_police' ordinal='1' />
+                  <column datatype='string' name='client_cle' ordinal='2' />
+                  <column datatype='string' name='courtier_cle' ordinal='3' />
+                  <column datatype='integer' name='compagnie_cle' ordinal='4' />
+                  <column datatype='string' name='fournisseur' ordinal='5' />
+                  <column datatype='string' name='source_compagnie' ordinal='6' />
+                  <column datatype='string' name='statut' ordinal='7' />
+                  <column datatype='integer' name='en_cours' ordinal='8' />
+                  <column datatype='string' name='type_assurance' ordinal='9' />
+                  <column datatype='string' name='produit' ordinal='10' />
+                  <column datatype='integer' name='interne' ordinal='11' />
+                  <column datatype='integer' name='police_evaluee' ordinal='12' />
+                  <column datatype='integer' name='donnee_test' ordinal='13' />
+                  <column datatype='integer' name='date_debut_cle' ordinal='14' />
+                  <column datatype='integer' name='date_fin_cle' ordinal='15' />
+                  <column datatype='integer' name='echeance_origine_cle' ordinal='16' />
+                  <column datatype='integer' name='echeance_recalculee_cle' ordinal='17' />
+                  <column datatype='integer' name='echeance_estimee' ordinal='18' />
+                  <column datatype='integer' name='date_creation_cle' ordinal='19' />
+                  <column datatype='string' name='date_debut' ordinal='20' />
+                  <column datatype='string' name='date_fin' ordinal='21' />
+                  <column datatype='string' name='echeance_origine' ordinal='22' />
+                  <column datatype='string' name='echeance_recalculee' ordinal='23' />
+                  <column datatype='string' name='date_creation' ordinal='24' />
+                  <column datatype='integer' name='q02' ordinal='25' />
+                  <column datatype='integer' name='q03' ordinal='26' />
+                  <column datatype='integer' name='q08' ordinal='27' />
+                  <column datatype='integer' name='q09' ordinal='28' />
+                  <column datatype='integer' name='q14' ordinal='29' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='fait!police_355F95E1FC7F41D2A9FB70F91CE91832' table='[Extract].[fait!police_355F95E1FC7F41D2A9FB70F91CE91832]' type='table' />
+            </properties>
+          </object>
+        </objects>
+        <relationships>
+          <relationship>
+            <expression op='='>
+              <expression op='[client_cle]' />
+              <expression op='[client_cle (dim!client)]' />
+            </expression>
+            <first-end-point object-id='fait!police_355F95E1FC7F41D2A9FB70F91CE91832' />
+            <second-end-point object-id='dim!client_0F152ECDEC4647DC8FFD843A1C2D9E62' unique-key='true' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[compagnie_cle]' />
+              <expression op='[compagnie_cle (dim!compagnie)]' />
+            </expression>
+            <first-end-point object-id='fait!police_355F95E1FC7F41D2A9FB70F91CE91832' />
+            <second-end-point object-id='dim!compagnie_DAC15B195FD44647B230FD081599B4D8' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[courtier_cle]' />
+              <expression op='[courtier_cle (dim!courtier)]' />
+            </expression>
+            <first-end-point object-id='fait!police_355F95E1FC7F41D2A9FB70F91CE91832' />
+            <second-end-point object-id='dim!courtier_F942D74DC05345BCBA545CC1346C2922' unique-key='true' />
+          </relationship>
+        </relationships>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='CTRL I1 Polices'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='fait_police+ (modele_etoile)' name='federated.1jxd9h211l1wml15kwnyx1tgcpec' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jxd9h211l1wml15kwnyx1tgcpec'>
+            <column-instance column='[police_cle]' derivation='CountD' name='[ctd:police_cle:qk]' pivot='key' type='quantitative' />
+            <column caption='Donnee Test' datatype='integer' name='[donnee_test]' role='measure' type='quantitative' />
+            <column-instance column='[donnee_test]' derivation='None' name='[none:donnee_test:qk]' pivot='key' type='quantitative' />
+            <column caption='Police Cle' datatype='string' name='[police_cle]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:donnee_test:qk]' included-values='in-range'>
+            <min>0</min>
+            <max>0</max>
+          </filter>
+          <slices>
+            <column>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:donnee_test:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[ctd:police_cle:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{863F287A-BAF9-4F71-A45B-E0F080762C09}' />
+    </worksheet>
+    <worksheet name='CTRL I2 Clients périmètre'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='fait_police+ (modele_etoile)' name='federated.1jxd9h211l1wml15kwnyx1tgcpec' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jxd9h211l1wml15kwnyx1tgcpec'>
+            <column caption='Dans Perimetre' datatype='integer' name='[dans_perimetre]' role='measure' type='quantitative' />
+            <column-instance column='[dans_perimetre]' derivation='Sum' name='[sum:dans_perimetre:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:dans_perimetre:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{5BB8A5BB-1A32-4FE5-BC87-5EB0EA659ADE}' />
+    </worksheet>
+    <worksheet name='CTRL I3 Injoignables'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='fait_police+ (modele_etoile)' name='federated.1jxd9h211l1wml15kwnyx1tgcpec' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jxd9h211l1wml15kwnyx1tgcpec'>
+            <column caption='Taux de clients injoignables' datatype='real' name='[Calculation_0675985062367232]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([q01]) / SUM([dans_perimetre])' />
+            </column>
+            <column caption='Dans Perimetre' datatype='integer' name='[dans_perimetre]' role='measure' type='quantitative' />
+            <column caption='Q01' datatype='integer' name='[q01]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0675985062367232]' derivation='User' name='[usr:Calculation_0675985062367232:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[usr:Calculation_0675985062367232:qk]' value='p0.00%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[usr:Calculation_0675985062367232:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{F04055B0-B6FC-4959-A775-527BF65D36E0}' />
+    </worksheet>
+    <worksheet name='CTRL I4 Échéances 90 j'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='fait_police+ (modele_etoile)' name='federated.1jxd9h211l1wml15kwnyx1tgcpec' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jxd9h211l1wml15kwnyx1tgcpec'>
+            <column caption='Police active' datatype='boolean' name='[Calculation_0675985063337985]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[en_cours] = 1 AND [donnee_test] = 0' />
+            </column>
+            <column caption='À échoir sous 90 jours' datatype='boolean' name='[Calculation_0675985063489539]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='DATE([echeance_recalculee]) &gt;= TODAY() AND DATE([echeance_recalculee]) &lt;= TODAY() + 90' />
+            </column>
+            <column-instance column='[police_cle]' derivation='CountD' name='[ctd:police_cle:qk]' pivot='key' type='quantitative' />
+            <column caption='Donnee Test' datatype='integer' name='[donnee_test]' role='measure' type='quantitative' />
+            <column caption='Echeance Recalculee' datatype='string' name='[echeance_recalculee]' role='dimension' type='nominal' />
+            <column caption='En Cours' datatype='integer' name='[en_cours]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0675985063337985]' derivation='None' name='[none:Calculation_0675985063337985:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0675985063489539]' derivation='None' name='[none:Calculation_0675985063489539:nk]' pivot='key' type='nominal' />
+            <column caption='Police Cle' datatype='string' name='[police_cle]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063337985:nk]'>
+            <groupfilter function='member' level='[none:Calculation_0675985063337985:nk]' member='true' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063489539:nk]'>
+            <groupfilter function='member' level='[none:Calculation_0675985063489539:nk]' member='true' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063337985:nk]</column>
+            <column>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063489539:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[ctd:police_cle:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{3A35A04A-05F2-4940-8DA6-31DC85590E80}' />
+    </worksheet>
+    <worksheet name='CTRL I5 Mono-police'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='fait_police+ (modele_etoile)' name='federated.1jxd9h211l1wml15kwnyx1tgcpec' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jxd9h211l1wml15kwnyx1tgcpec'>
+            <column caption='Police active' datatype='boolean' name='[Calculation_0675985063337985]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[en_cours] = 1 AND [donnee_test] = 0' />
+            </column>
+            <column caption='Client du périmètre' datatype='boolean' name='[Calculation_0675985063448578]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[dans_perimetre] = 1' />
+            </column>
+            <column caption='Polices actives par client' datatype='integer' name='[Calculation_0675985064267780]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='{FIXED [client_cle] : SUM(IF [Calculation_0675985063337985] THEN 1 END)}' />
+            </column>
+            <column caption='Client mono-police' datatype='boolean' name='[Calculation_0675985064333317]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[Calculation_0675985064267780] = 1' />
+            </column>
+            <column caption='Client Cle' datatype='string' name='[client_cle]' role='dimension' type='nominal' />
+            <column-instance column='[client_cle]' derivation='CountD' name='[ctd:client_cle:qk]' pivot='key' type='quantitative' />
+            <column caption='Dans Perimetre' datatype='integer' name='[dans_perimetre]' role='measure' type='quantitative' />
+            <column caption='Donnee Test' datatype='integer' name='[donnee_test]' role='measure' type='quantitative' />
+            <column caption='En Cours' datatype='integer' name='[en_cours]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0675985063448578]' derivation='None' name='[none:Calculation_0675985063448578:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_0675985064333317]' derivation='None' name='[none:Calculation_0675985064333317:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063448578:nk]'>
+            <groupfilter function='member' level='[none:Calculation_0675985063448578:nk]' member='true' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985064333317:nk]'>
+            <groupfilter function='member' level='[none:Calculation_0675985064333317:nk]' member='true' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985064333317:nk]</column>
+            <column>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063448578:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[ctd:client_cle:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{E13EEC77-DBBE-4923-9D8D-9F3B24ED61B2}' />
+    </worksheet>
+    <worksheet name='Compagnies - classement'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='fait_police+ (modele_etoile)' name='federated.1jxd9h211l1wml15kwnyx1tgcpec' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jxd9h211l1wml15kwnyx1tgcpec'>
+            <column caption='Police active' datatype='boolean' name='[Calculation_0675985063337985]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[en_cours] = 1 AND [donnee_test] = 0' />
+            </column>
+            <column caption='Compagnie' datatype='string' name='[compagnie]' role='dimension' type='nominal' />
+            <column-instance column='[police_cle]' derivation='CountD' name='[ctd:police_cle:qk]' pivot='key' type='quantitative' />
+            <column caption='Donnee Test' datatype='integer' name='[donnee_test]' role='measure' type='quantitative' />
+            <column caption='En Cours' datatype='integer' name='[en_cours]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0675985063337985]' derivation='None' name='[none:Calculation_0675985063337985:nk]' pivot='key' type='nominal' />
+            <column-instance column='[compagnie]' derivation='None' name='[none:compagnie:nk]' pivot='key' type='nominal' />
+            <column caption='Police Cle' datatype='string' name='[police_cle]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063337985:nk]'>
+            <groupfilter function='member' level='[none:Calculation_0675985063337985:nk]' member='true' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:compagnie:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[ctd:police_cle:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063337985:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:compagnie:nk]</rows>
+        <cols>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[ctd:police_cle:qk]</cols>
+      </table>
+      <simple-id uuid='{79AF0752-5840-4282-A6E9-DBFEBD4EB93A}' />
+    </worksheet>
+    <worksheet name='Compagnies — classement et Pareto'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='fait_police+ (modele_etoile)' name='federated.1jxd9h211l1wml15kwnyx1tgcpec' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jxd9h211l1wml15kwnyx1tgcpec'>
+            <column caption='Police active' datatype='boolean' name='[Calculation_0675985063337985]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[en_cours] = 1 AND [donnee_test] = 0' />
+            </column>
+            <column caption='Rang compagnie' datatype='integer' name='[Calculation_0675985075068943]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='INDEX()'>
+                <table-calc ordering-type='Rows' />
+              </calculation>
+            </column>
+            <column caption='Compagnie' datatype='string' name='[compagnie]' role='dimension' type='nominal' />
+            <column-instance column='[police_cle]' derivation='CountD' name='[ctd:police_cle:qk]' pivot='key' type='quantitative' />
+            <column caption='Donnee Test' datatype='integer' name='[donnee_test]' role='measure' type='quantitative' />
+            <column caption='En Cours' datatype='integer' name='[en_cours]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0675985063337985]' derivation='None' name='[none:Calculation_0675985063337985:nk]' pivot='key' type='nominal' />
+            <column-instance column='[compagnie]' derivation='None' name='[none:compagnie:nk]' pivot='key' type='nominal' />
+            <column-instance column='[police_cle]' derivation='CountD' name='[pcto:cum:ctd:police_cle:qk:2]' pivot='key' type='quantitative'>
+              <table-calc aggregation='Sum' ordering-type='Columns' type='CumTotal' />
+              <table-calc ordering-type='Columns' type='PctTotal' />
+            </column-instance>
+            <column caption='Police Cle' datatype='string' name='[police_cle]' role='dimension' type='nominal' />
+            <column-instance column='[police_cle]' derivation='CountD' name='[rank:ctd:police_cle:qk:2]' pivot='key' type='quantitative'>
+              <table-calc ordering-field='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[compagnie]' ordering-type='Field' rank-options='Competition,Descending' type='Rank' />
+            </column-instance>
+            <column-instance column='[Calculation_0675985075068943]' derivation='User' name='[usr:Calculation_0675985075068943:qk:3]' pivot='key' type='quantitative'>
+              <table-calc ordering-field='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[compagnie]' ordering-type='Field' />
+            </column-instance>
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063337985:nk]'>
+            <groupfilter function='member' level='[none:Calculation_0675985063337985:nk]' member='true' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <computed-sort column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:compagnie:nk]' direction='DESC' using='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[ctd:police_cle:qk]' />
+          <filter class='quantitative' column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[usr:Calculation_0675985075068943:qk:3]' included-values='in-range'>
+            <min>1</min>
+            <max>53</max>
+          </filter>
+          <slices>
+            <column>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063337985:nk]</column>
+            <column>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[usr:Calculation_0675985075068943:qk:3]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[pcto:cum:ctd:police_cle:qk:2]' field-type='quantitative' max='1.6440371143672479' min='-0.28302272082829366' range-type='fixed' scope='cols' type='space' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' value='353' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='4' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[ctd:police_cle:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='5' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[rank:ctd:police_cle:qk:2]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[rank:ctd:police_cle:qk:2]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='6' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[pcto:cum:ctd:police_cle:qk:2]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[pcto:cum:ctd:police_cle:qk:2]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:compagnie:nk]</rows>
+        <cols>([federated.1jxd9h211l1wml15kwnyx1tgcpec].[ctd:police_cle:qk] + ([federated.1jxd9h211l1wml15kwnyx1tgcpec].[rank:ctd:police_cle:qk:2] + [federated.1jxd9h211l1wml15kwnyx1tgcpec].[pcto:cum:ctd:police_cle:qk:2]))</cols>
+      </table>
+      <simple-id uuid='{01C0554D-27BD-4147-B468-4CA43DF98945}' />
+    </worksheet>
+    <worksheet name='LOD — comparaison'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='fait_police+ (modele_etoile)' name='federated.1jxd9h211l1wml15kwnyx1tgcpec' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1jxd9h211l1wml15kwnyx1tgcpec'>
+            <column caption='Police active' datatype='boolean' name='[Calculation_0675985063337985]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[en_cours] = 1 AND [donnee_test] = 0' />
+            </column>
+            <column caption='Ancienneté client (mois)' datatype='integer' name='[Calculation_0675985065160710]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='DATEDIFF(&apos;month&apos;, DATE([date_creation]), TODAY())' />
+            </column>
+            <column caption='LOD FIXED' datatype='integer' name='[Calculation_0675985065447431]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='{FIXED [client_cle] : COUNTD([police_cle])}' />
+            </column>
+            <column caption='LOD INCLUDE' datatype='integer' name='[Calculation_0675985065512968]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='{INCLUDE [client_cle] : COUNTD([police_cle])}' />
+            </column>
+            <column aggregation='Attribute' caption='LOD EXCLUDE' datatype='integer' name='[Calculation_0675985065566217]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='{EXCLUDE [compagnie] : COUNTD([police_cle])}' />
+            </column>
+            <column caption='Actif' datatype='integer' name='[actif]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0675985065160710]' derivation='Avg' name='[avg:Calculation_0675985065160710:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0675985065447431]' derivation='Avg' name='[avg:Calculation_0675985065447431:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0675985065512968]' derivation='Avg' name='[avg:Calculation_0675985065512968:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0675985065566217]' derivation='Avg' name='[avg:Calculation_0675985065566217:qk]' pivot='key' type='quantitative' />
+            <column caption='Client Cle' datatype='string' name='[client_cle]' role='dimension' type='nominal' />
+            <column caption='Compagnie' datatype='string' name='[compagnie]' role='dimension' type='nominal' />
+            <column caption='Compagnie Cle (Dim!Compagnie)' datatype='integer' name='[compagnie_cle (dim!compagnie)]' role='measure' type='quantitative' />
+            <column caption='Compagnie Cle' datatype='integer' name='[compagnie_cle]' role='measure' type='quantitative' />
+            <column caption='Compte Reel' datatype='integer' name='[compte_reel]' role='measure' type='quantitative' />
+            <column caption='Dans Perimetre' datatype='integer' name='[dans_perimetre]' role='measure' type='quantitative' />
+            <column caption='Date Creation' datatype='string' name='[date_creation]' role='dimension' type='nominal' />
+            <column caption='Date Creation Cle (Dim!Client)' datatype='integer' name='[date_creation_cle (dim!client)]' role='measure' type='quantitative' />
+            <column caption='Date Creation Cle' datatype='integer' name='[date_creation_cle]' role='measure' type='quantitative' />
+            <column caption='Date Debut Cle' datatype='integer' name='[date_debut_cle]' role='measure' type='quantitative' />
+            <column caption='Date Fin Cle' datatype='integer' name='[date_fin_cle]' role='measure' type='quantitative' />
+            <column caption='Donnee Test' datatype='integer' name='[donnee_test]' role='measure' type='quantitative' />
+            <column caption='Echeance Estimee' datatype='integer' name='[echeance_estimee]' role='measure' type='quantitative' />
+            <column caption='Echeance Origine Cle' datatype='integer' name='[echeance_origine_cle]' role='measure' type='quantitative' />
+            <column caption='Echeance Recalculee Cle' datatype='integer' name='[echeance_recalculee_cle]' role='measure' type='quantitative' />
+            <column caption='En Cours' datatype='integer' name='[en_cours]' role='measure' type='quantitative' />
+            <column caption='Interne' datatype='integer' name='[interne]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0675985063337985]' derivation='None' name='[none:Calculation_0675985063337985:nk]' pivot='key' type='nominal' />
+            <column-instance column='[compagnie]' derivation='None' name='[none:compagnie:nk]' pivot='key' type='nominal' />
+            <column caption='Police Cle' datatype='string' name='[police_cle]' role='dimension' type='nominal' />
+            <column caption='Police Evaluee' datatype='integer' name='[police_evaluee]' role='measure' type='quantitative' />
+            <column-instance column='[actif]' derivation='Sum' name='[sum:actif:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[compagnie_cle (dim!compagnie)]' derivation='Sum' name='[sum:compagnie_cle (dim!compagnie):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[compagnie_cle]' derivation='Sum' name='[sum:compagnie_cle:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[compte_reel]' derivation='Sum' name='[sum:compte_reel:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[dans_perimetre]' derivation='Sum' name='[sum:dans_perimetre:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[date_creation_cle (dim!client)]' derivation='Sum' name='[sum:date_creation_cle (dim!client):qk]' pivot='key' type='quantitative' />
+            <column-instance column='[date_creation_cle]' derivation='Sum' name='[sum:date_creation_cle:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[date_debut_cle]' derivation='Sum' name='[sum:date_debut_cle:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[date_fin_cle]' derivation='Sum' name='[sum:date_fin_cle:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[donnee_test]' derivation='Sum' name='[sum:donnee_test:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[echeance_estimee]' derivation='Sum' name='[sum:echeance_estimee:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[echeance_origine_cle]' derivation='Sum' name='[sum:echeance_origine_cle:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[echeance_recalculee_cle]' derivation='Sum' name='[sum:echeance_recalculee_cle:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[en_cours]' derivation='Sum' name='[sum:en_cours:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[interne]' derivation='Sum' name='[sum:interne:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[police_evaluee]' derivation='Sum' name='[sum:police_evaluee:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[avg:Calculation_0675985065566217:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[avg:Calculation_0675985065447431:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[avg:Calculation_0675985065512968:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <manual-sort column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[:Measure Names]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:actif:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[avg:Calculation_0675985065160710:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:compagnie_cle:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:compagnie_cle (dim!compagnie):qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:compte_reel:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:dans_perimetre:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:date_creation_cle:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:date_creation_cle (dim!client):qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:date_debut_cle:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:date_fin_cle:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:donnee_test:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:echeance_estimee:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:echeance_origine_cle:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:echeance_recalculee_cle:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:en_cours:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:interne:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[avg:Calculation_0675985065566217:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[avg:Calculation_0675985065447431:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[avg:Calculation_0675985065512968:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1jxd9h211l1wml15kwnyx1tgcpec].[sum:police_evaluee:qk]&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <filter class='categorical' column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063337985:nk]' context='true'>
+            <groupfilter function='member' level='[none:Calculation_0675985063337985:nk]' member='true' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063337985:nk]</column>
+            <column>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='128' />
+            <format attr='width' field='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[:Measure Names]' value='179' />
+            <format attr='text-format' field='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[avg:Calculation_0675985065566217:qk]' value='' />
+            <format attr='text-format' field='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[avg:Calculation_0675985065447431:qk]' value='n#,##0.00;-#,##0.00' />
+            <format attr='text-format' field='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[avg:Calculation_0675985065512968:qk]' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1jxd9h211l1wml15kwnyx1tgcpec].[Multiple Values]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:compagnie:nk]</rows>
+        <cols>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{F62A51D6-950B-4264-A114-A51F781B34FF}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' name='CTRL I1 Polices'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:donnee_test:qk]</field>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:police_cle:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{69AD950B-553B-4854-986B-6583032A3983}' />
+    </window>
+    <window class='worksheet' name='CTRL I2 Clients périmètre'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{9ECDE006-C663-4A19-BBD0-C1A5AE031EC3}' />
+    </window>
+    <window class='worksheet' name='CTRL I3 Injoignables'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{CDC5BF67-E614-4D34-9430-577F35439074}' />
+    </window>
+    <window class='worksheet' name='CTRL I4 Échéances 90 j'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063337985:nk]</field>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063489539:nk]</field>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:police_cle:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{EA570D36-1630-4BE5-AFCA-AAA008538F97}' />
+    </window>
+    <window class='worksheet' name='CTRL I5 Mono-police'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063448578:nk]</field>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985064333317:nk]</field>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:client_cle:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{15587721-CF62-4066-8DE0-F9386918B42B}' />
+    </window>
+    <window class='worksheet' name='LOD — comparaison'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[:Measure Names]</field>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063337985:nk]</field>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:compagnie:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{EE2F688A-6FE3-4AD0-B1DC-5DAD29C4D312}' />
+    </window>
+    <window class='worksheet' name='Compagnies - classement'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063337985:nk]</field>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:compagnie:nk]</field>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:police_cle:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{AEA24F3E-607C-4073-8327-FE095CE7C2CB}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Compagnies — classement et Pareto'>
+      <cards>
+        <edge name='left'>
+          <strip size='192'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:Calculation_0675985063337985:nk]</field>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:compagnie:nk]</field>
+            <field>[federated.1jxd9h211l1wml15kwnyx1tgcpec].[none:police_cle:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{7D620DFB-745C-41AB-9925-5AD94B02B8B6}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='24' name='CTRL I1 Polices' width='64'>
+      iVBORw0KGgoAAAANSUhEUgAAAEAAAAAYCAYAAABKtPtEAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAC+UlEQVRYhe2YbUgUURSGn3IyMbPcBKEoEcyCKKjIHwUVff1LjJWgCMktayvpiz4oYaHA
+      FqKoVEhILTBJwUoQiTBLiQKhpEx/bPg1WqbZaisk6Yyd/qzL7mQQVDtG+8L9Me855973vtx7
+      ZpgpIiL8x5hqtgCzETLAbAFmI2SA2QLMRsgAswWYjZABZgswGyEDzBZgNv57A5TgLjdKd00x
+      LxfYSV3kpdzPuFFQx0dDZnZ2diChf+Bx4WVu1w2TuC0Tu3U5Fp/6IZrK8ym430rk+h0csW1m
+      frhxbZ326jzu9CRjz1zDnHFaggJN3I235Ih1l1xw7BVHvX/oiwz090u/32gtOWCo90jtWbtc
+      bXSLJpq4ax1iy28RzTt3W5Fdjt/rkhERGXEVie1ktXiMCtqKJMvplNM7b0mnHx+kK+ChY3AZ
+      jrISzmycGxhSIomJjSXWNwZ49CQhMMddw4OZGRxabkFBwbLhIFuay3muA7zm7pv1nNo2n3Ag
+      PCmd/ZYq7qt+9Xo7pbkedp9YzXSDsiAZMIeVG/yP7M/x5WEhr7akB5ItTXxbtsTvvsaxatUI
+      rV2A2kxv4lLifDGFFckW3rbpPkYtz6Vn+z5WTrD+JGuCKhWVFjKscQGsrutERc0I4MLCulHf
+      AWNjRBhiiqLQ2f3eO2UpV7q2c3h1YI4v949p/230UX6smIRL50g2qFJmzeZjswpr472Mjtoe
+      QdImIGIWQ+0qOvG+zagdnSxeGA8v8rCer0EDdqQAfGWwX+NFSiMZ16+RNo9gNUE/1DsCm6AX
+      WoNT0gtcE9doDeJMz5cWzfvsqZWzR8ukV0REeqXMflyqx7ue1iZFdqc0aBNNVC8OQxMM0glw
+      UZlTQQtATxNN5JDzFFiSRnbqIqCPuzcH2HkpaeJyJZmDex5iy3CwdVMMz6pcrLuY7733cVhP
+      riDLtg/X1jUMPqpiWmYxtl/c2RSRf+in6OgQn4bGiJwdQ6Rxg/owg5+HCYuOJfqHb4Cf498y
+      4C9gkr0Fgo/vlfmRq7wWeWoAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='24' name='CTRL I2 Clients périmètre' width='64'>
+      iVBORw0KGgoAAAANSUhEUgAAAEAAAAAYCAYAAABKtPtEAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAACeElEQVRYhe2YT0jTYRjHP1qGLpA2ow5ahkoGq8A8dCqiS2AQgqvIov+ExMoOHgppkTDL
+      DnUxMgSZMRDCQOrQQRSnGFqm4p/IyWKihTa3pdDEbfF0WM5tKqzTK7gvvIfn+z7P8375/nie
+      wy9JRIQNjGTVAlQjYYBqAaqRMEC1ANVIGKBagGokDFAtQDUSBqgWoBob3oDNqgUA4J+kteEV
+      H92AJo+iSyUU6FaR5p+kteEzu8uKyY+g3d311HX8jGD0GCqLySeI52sH7973MuUDNFkcNZzj
+      yK4ty6miHE6xGo1i/fJbAiKyOPNJaq/ei04JuKXfUi4lF6rFdN0ktpgONtNteT3pEpdr6czJ
+      ooiIDEpLXaeMz4WiUG+jNE8v16o3wGmRUpMthiqNzpntk7Z+twRExGaKNWBKrMYn0hf3c6US
+      +Zz6HZB9jKI5G+2eYCj222kb2B+dk1HI8QLdGvM6wTdy2BPHU0HPB5o693GicJlbBzsgm/NV
+      RTw3nualJp0Fl47LNTXxly8ks9XVyJVTjUAKKTv1nLlVwdmD6f8Sxmgx1/O2d4hFfTkPX9wn
+      L2IFqB+B7iq5aHFGc6O1a6avHIGVcFqM8nRw9btA7yMxWqfCsfoR2L4D7A7mw0SQ7wMj8ddP
+      2LH7I4kZenogJwuY97A0WUvwzbogNTUcqx+Bvdd4cOgud262k5uZBl4HjswyGiJzxlowN48C
+      8GNoCMxmugC9oZJi7TRvyioY1x0mVwtexzAawzNMGcBEF9U3mvDlHSAzDfA6GOYk1Y8zwq2T
+      RNbJT9GgD+8vH2i2odX8/3cJ+ryEyrXElofu/rBpld7rxwBFUL8DFOMvtBpucnhai7MAAAAA
+      SUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='24' name='CTRL I3 Injoignables' width='64'>
+      iVBORw0KGgoAAAANSUhEUgAAAEAAAAAYCAYAAABKtPtEAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAADMUlEQVRYhe2Yf2jMYRzHX7hdF2vYjiHbONzo6iSFkB9DatyadpHI8sdYfoYpjBO5yI/N
+      SDG2brT8HCLCJDfM/FjWhpixm5m5LactZ7O7evxhs7vbTaRv35V71fPH9/Pr+Tzv7/M83/p2
+      E0II/mO6y92A3AQEkLsBuQkIIHcDchMQQO4G5CYggNwNyE1AALkbkJv/XgCFdKVbqM7Ppjgy
+      mfhoX58bx7M8rn+byeJJYX6zPz84ztG7dR4WHcbUeLxLNfLYcpj8PkZSWydx197hRPZDmobH
+      kpgwhtC2FdqtnH6pZeH0gV4VJBDAjeNZLjvNtwnXqWiegZcALdX5HNhyDLs2ih6REzoV4MWt
+      52iTtjFd1WZREuIT03jnAOc/BfG+0t46STlZ6RXE7EplyKsMtuaGsjcxCnBScPIh4cundphH
+      giPQQOUXPaYzp9g8Y1AHb2UlLM66wMEleoJ/U6XaMRjNYDVqddsIQekZ0FhARr6elIUR7W+x
+      5gkfR85EqwSl3sDId/epAdzFmVh1K4jxVRBJBAhjbIzH1vMhesosIpT+fZ68Q8OQTr1OCo9c
+      RJOcQLinWaWCpubWh2aaUKGiirNF0ayN9bN6JL0D/o1e9TksjcsBgggK1zF/dQoL9D8X4Sw8
+      xLnIdRyMAqo8ksImo/+QwdWK9Ywqs1A3fitBNy8RbJxHyb4k8uw9+RYSi9k0m/5tOUJKrCZh
+      snbis1mEyWL741I2yyqRViJE7aUNwmAwtI/YaWLC5FnCYEgTRV4ZDcKalimeuoSwWbaIrLf+
+      5+2yO6C8BbS/joqdoiLQzIUBo/dzJd4jsCqHRdlDyd0xxSvfWXgEa/RKtinAPVRBlc0NGgVu
+      ey30U/+Kk0CA11w2X+AFwMdSSjFjvgfojKTGq3lw/Ch364CvrymteYX5QzD0n0Zy0iR6F2xn
+      zqM4bm4cS15yHG9CxzOsL3x5W0ZPYzom/x+MjriLybyqZdnun0dGMTER7aY1pJeP4E1FBCl7
+      erXH/uWmlpCv4sbmjeJaQ7vF5XSI+nqHcLr+spTLJTqmuITT0SC++1i7CdFF/go3lWAt0zB1
+      nP/bWiq6jgAy8QMg87xAMpwylgAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='24' name='CTRL I4 Échéances 90 j' width='64'>
+      iVBORw0KGgoAAAANSUhEUgAAAEAAAAAYCAYAAABKtPtEAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAACiklEQVRYhe2YX0jTURzFP5qunDBzDkWELDJFKsSMiJSQIh9Giyj1QWMpYQ2xECr6h5ME
+      E0EStMKwLCSpyMCXoijNIUJmkCA+LNKaqZSpa2Jac3V7MPW3aUgQ3IE7cB9+h/P9ncO59/KD
+      n58QQrCM4S87gGz4CpAdQDZ8BcgOIBu+AmQHkA1fAbIDyIavANkBZGPZFxAgOwAAzo88q6vn
+      1SigjkF/+CCJWvdo1qZSGnsURHgqprxkaK+lpnV4wSs3pl9gf5yCcPXxqPouQ9tM5CWHzdFe
+      UICNhpMVkF/OmXg1v4ZfU3vaTOLNS26al21B7D5nJGaWWqEmBCAxnWNxPxVaB0/M11BFKj1c
+      9NVX0v0jmO53E24FyL8CtlYeazPIjlcTAKjCt7J3p81DNEi/M5oNOh262RU6ow9Qh85zOh26
+      see8WJdFmmZ+2tXXQJUjh1M7Vi6wl19AdCp6h4WWMdfMs/MtzW82uWsG3zO8Zi1hC6c98I2n
+      N7pIMyYpjraN+1VDZB5NWvS4e8EViCa7RM/VggyuqzVMfdGSU17uLhEq/Nsusq8NCAwkJCKF
+      3KLj7Ir0iG9rpEmbS3WEgmqopD+zlOzgv9gL2WgvEcbbH9y5nitLjlnMBaLJriA+3ROFZouY
+      UFCdVQeEwWCYX3tSxPZUvTCceCAG/mjkF2CtEcbzzcIxR0yLgTsmN8lIr1WMTiuI6Q5Rln5Z
+      dClmOsqMosa6hJfFLLI8ypZ/BWKPULzlLIX5LayPCgJ7L71RJuoUklXfOyk+ZGYyZjNRQVMM
+      dttJKCojYVbw+SG3xrKoiP13ez8hvOSnqGsS+9dJUK8mVL34vjjHRxh3qtDoNKj+k633FCAJ
+      8j+DkvEbkId3fW+xwa0AAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='24' name='CTRL I5 Mono-police' width='64'>
+      iVBORw0KGgoAAAANSUhEUgAAAEAAAAAYCAYAAABKtPtEAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAACdElEQVRYhe2YXUhTYRzGH2tFNVjhdF1ERkJ0VRDRgm6kRUgRIk0qKtYHYYpBSjtRzBZM
+      1mIYfdgHXSSLPqixVhqFIouWpaxMZSj0QcsZqJXb2toW7iz+3YRnm9tuLN4N97t8z/M+58/D
+      +z4HTh4REWYws1gPwJpcAKwHYE0uANYDsCYXAOsBWJMLgPUArMkFwHoA1sz4AESsBxCI4EtH
+      M94WVaF8ZbLnAXx8fBfXHz6FN38jSnbuwb51sgTJa5iaOrCoQiN4RL5hoN2KFqcHgBRy1UFs
+      XjpX2EPM4cnTa6Kjyr10RnuItPZkmiC90u0irnWYJoiI+BC5hr8maPxk06rJ0LAjxqOfrh44
+      RqY3IxTiifiQi6zcEbo9JOzKgADGqcfWSx6eiOza5AGM3aNag4P4NC5+u45OWMZoyLRb8Pjl
+      J/9EgjDhHRnQAVKsVaxBfprL6Hn5HJINcogQQWDch3A0QRDqwhVrMaqUi+PX50kgiTntiI7C
+      bPFidcwVy6AOSE0wCHy2VWP/AylWyObD964P0XIjGpXFECGErktmFNVdwDIA7hQe0dFnMBw3
+      Q8YZcTgmp6wIoKBwAQq36XBuq3hyzX3zNO64q7GwqRLNHwB0l+E+gN8/vyMwpwx9WzRorVuP
+      wIsGqB2laOQUOHVLMdV8Wtf3X5OqA4JtxKlu0KfJEvDTE+4ktQWnSuM6gHrIqLpMg2nKIwNO
+      wHs80lswCAAjTjihh74T0Gg0gkRcivqa86itVENesgpehx3eTfU4K07l+Rf3APpdLejc3h63
+      vFx1DRcrlgAA8oiy6KdoNAzfjzBmSwriy20aZFcA/4EM+Ayy5Q80jl87v/iZkAAAAABJRU5E
+      rkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Compagnies - classement' width='192'>
+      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
+      xR9tkQcAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Compagnies — classement et Pareto' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAgAElEQVR4nO2dWZglZ3mY39qrzr529/Qy07NLIwkkhJGEYj8Y7NiWjE0wJNiP8/gJdpzA
+      hR0vSfzkIuE6d7lwDDYBA94SJ15YJECAHXAwIAkJCWn2RbP03n32c6rq1F9/Lnp6pFk009Nd
+      dc7pmXpvZqb7zF9f96nvVL31/f/3K1JKSULCXYo67ACuRUpJkpMJg2LkEkAIQa/XG3YYCXcJ
+      I5cACQmDJEmAhLuaJAES7mp0YKSkcyOWUYop4c5F3/hLu90eZhxXEELw6tlFpKLFMn4oQ1Ql
+      nguflBIUBSWW0eONfatj7ypnqBbSV48VhrxyZgFF07l/79j2YwtDVDWan3vjg1VR1t8lfeMf
+      2Ww2kgNslmZ9Bd3KEAQCBYnX7VAcG0MKwae+8g2Wm/5A40nYGr/y02/l/T82cdXXhBB85plX
+      afQEf/FffoFLZ46Tm76HrLm1YwRBgK7rt37hJgjDEOBKQg3HAaSkVquzVqtz4dSrBIpKvbbM
+      Sq0zlHAS4iVrCmrusKO4MUNJABkKpKIjAp/S+BTd+jK6U0D4yfP/O5G1RptWbXXYYdyQaK4r
+      t4mi6czOzt7we0EQ8LOPHcQPY7rXjfB+8lpkKEF5/f4yauKMfatjH5mt3vDrP/PIAUJFBxRm
+      73tkm9HFx1AS4FbsmSigaEYsY4ciRNXiSoBw/eSPKwHeEHvaNjg4XY5s7CjvswH2TORRNJMX
+      Ty2gqQoP7BuPbOwoGVgCNOsrGE4R27z1yff7f/1sIsG34PBMmf/6kZ8cdhhvysf/9nkW6h4A
+      Kcvgz//z+3nt7GmMdIHJ8cqQo3udwSTAZelVWy6ddotM2kG1UihSEng9ep4kZYX4OOye2v5j
+      s4TRJJ2yWW13YIQSYCASLKUAVUeikE2ZoNv0Om16nSb9UGF8okogJLoa1xP0hOET8oMXX0Y3
+      4rm13SoDuQIoqs6ePbM3fU0+dwBYvxd97zsP4YuY7qOlRI3pHj3+QtjrsZfzqZiOEg1PPHoA
+      X6x/vhq6BorGe376Z4Yc1fWMpATvHsuDFk9o8T8FUm7pwNVCmulq7rbHj1pU42RmLH/Vg4wX
+      Ts6TT9vsmywOMarrife3KUM6PQ8R9Mlmswjh0u0pZDPWxgvw/ABkiGVZV/7b7//NnS3B733n
+      IX7tZ9827DBi5ROff12CN3jk3il+75fewemTZ6lM7aaYHf5VLPYEuHj+PH0hMDXQLR2vo5Kv
+      5Oi160gp6biSSjkP/S5eIsF3PKpmItwmq/X2XZAAikJ1fIK+16PbaZPNZZFpg3qrhWMaWOkc
+      erONpim4rkQ3Egm+0xFel75isImn4QNBGbVF8UEQ8KVvH6MfVyU49tmgcCsNPjBd4sEDEzd9
+      zY2I0wGiHFsIwZf+39HrqvmTlSzvvH9mqLFdOxluJI1qppqDuCrBMU8nUBTlplMhHEvn3j03
+      nj5wJzFdzYJ2/fTP75+Yp5AZHRmOJQHCwGN+cZXq+DjG5dK953lXia7f7aKl0wRuj0atTmV8
+      go0ywH//2+fuWAmenSjw337jp4cdRux84gvfv06CN3jkyBT/6Zd/lPnzJ3Gq+yg48az92Azx
+      JEDfpev6LCws4XdbpAt5pOfRaLVxHJtMoYzhdjHSaeori6ystWk0GliZPFMTd/6nYwL03San
+      jr3KuDVNwXGGFkcs9wKKbmFqEksJ0B0H31fQdIO0rWPYWdqtFqqhMn9xHt20mZ6exLYMsplM
+      HOEkjCChkJhOauhT4EdSgp/6x+PxSXCchTB5eTboTSQ4n7H4iYf3bWn8nSTBT337KH5441ub
+      yUqGx+7bvAzfdRI8VcmCuvMqwaGUKCjsnypSzA7vsj4KTJazN32Q8fzxOQoZm/1TpQFGdT2x
+      JcDq4gLZ6hjLC4tM7ppAhB5uT8UyQuqdHtmUQ9/3SGVyXDsH7g92uAT/h198nMcfuP3HfXcS
+      f/jFN5fgDR49Ms3vfegd/PDVV5k9cC/ZlHXT18dBbAngeh06519jqdGl7/VAC3CbCpYl6aoW
+      gdej227C8hqB8FFkiJUuJBJ8lxH0XVaW15jc0wcGnwCx1eOcTBERwvREGU3TMA0bTVewLIuU
+      46x/zTTJZnNM7NqFbZqJBN+FqJpOuZSn4978ahEXIynBT39np0rwugM8cmSKqS3M9rwVO0mC
+      n/7HY7dc1z1ZyfLokemBxrYjJHhXKQNqPJVgEQo0NbrCi2293vxJCIGiKLEl2E5iYpPv4XPH
+      5ihkbQ4MSYZjT4B2p41jqPTEeh2gXqtTKBZu+n8+/vnnd4wET1dz/P5vPTHsMEaOP9qEBG/w
+      2H3T/MdffJSjR48xe+AwKWtwq8ZiT4Da6gproke9q6MiSKVtlpcWqI5VOXP6AuXxIlJqGHh4
+      OOyZGs3uAQnx0q5dYm6hSXGiS8rKD+y4sSdAOpsj6xQRCy1UTcU2dVRLY3FplWw2g53JYSFp
+      NnxMY3hzQhKGi50pU8ot0u+LgR53JCX4y985QV/G2Lsnwnv0bMq8UtmN2wF2kgR/+TvH3rQS
+      fC2T5SyPHJkaSGw7QoLHi+nYKsEiDNFucYJaps5b9ie3YtthrJC+rQcZzx69RDHnDFyGB5IA
+      zdoqrY5LoZTH9UJUAgr5AlIK+kK5fOsj2ZhD84kvDFeCJ0oZPvG7Pzu0498JfPJLL2xagjd4
+      7L5pfvcDD3H0+ElKE3uYGot/zcBAEqDVbuN2O9R1g5WVVfJpg3q9hqop9DsCLZdFtGsY6TxT
+      E8ma4LsZ3UqTtY2BtesfyANr0zBA03F7LumUjeOk0TUNw7BI5/IIr4dpWWQzg92jIGEEkSHS
+      yJBzBnN3PpCjVCcm2ewMnyAI+Gc/eg9BTBK8mUpw2t7iTg4JV/j5xw/f9oOMXeUsKCp79+6J
+      KarrGUkJrhZSyJgqwaEQqNqbP52wDY23bmHBesLVVPIp5G2u65bAd49eYnY8z3hpMPPCYk0A
+      KSUrSwvodoZ8No2iKOvzZRTlDcoLIKnX6jipNLqu8Ydf+P7QJDgR4Gj4H0/dvgRv8OvvfZgf
+      PZzn4kKNg/ccjq3VJMScAKLfxfNByA7HL5xFU00UU0OqGqGQaKJPNp9ludYi55h0PcF4dTS6
+      BSQMl9WlZRbn55k+cIhUjKYaawJouo0Qi0jFxLIdMk4WO2tSa/YwDAPHMOn1WqQdm1TKRkY4
+      SS1hZ6PbFvlCASXmOm2sCaCoGntmr1//mnvDTOEiV0+MC4KA9//YPQQypm1SbyHBKXu02nfv
+      VN73Tw7T3+J7eGS2wsyuIjOz6/8OgjC6wK5hJCW4nEsh41oT/CZbJNmGzoMHE/mNilLO2fKD
+      jMVah8Vah70ThdhleMtnmQwFCwsLZPIlMikbLvfGv/L9N8iu7HdYaYYofpP8+BSmCq7rYtv2
+      GwYU1Bodctk0f/TFwUvweDHNH/779w70mHcyn3rqxS1L8Ab/5uce5vEDOc7Or/KW+49ct3Y8
+      CracAO7aAtLO0eutcfG8T8oBqQRYep7G2jJW2sITCqqiMjuZZXG5jd5ZYK2vkDOgUathpnPY
+      po7faxMqGprukMumb33whLuGtXqN1sIZlvcfYTyGZtJbTgArX8K9sIid0pmcnKDdWkbVTNrN
+      OqGUCFTSKQvdsFA1k0LaREvtwteg3fMoFgr0Q0mr3SOXstDtNMPatzthdBkfG6fWdCnZt37t
+      VohlOrTveeiWtaXTOQgCnnn2JEFs3aFvvEVSyjZ4zxYbVm2QTIdeRwjBM987se113Q/sG2d2
+      V2HnTYc2re21tyhm7Pgk+AZPgQ5MlagWkluvKClE8B7Or7WYX2uxeyzHVDWeVWIDewokZcjC
+      pQuoTp6x0voPI8Pg8nRohWazSy63bvyf/NILA5Xg3/zAI7z7bXsHdry7gU8/vX0J3uDXnnyQ
+      Slrh/GKdvAX1nuTQ/mjmCw0sAdZvDTSUXpPl5Q6rrYBiRqNZ8yiMFagtLtPulpNKcMIN0cwU
+      YTDPqgt90Y9s3IFZZyj6LC2vEkhJvd4inclRLhawLZOgLxibmEiKUAlvit9rs7ZWRyUgJLoi
+      6UiuCf7asycHWgl+8MAE02Pbb2SVSPA6Qgi+9r0TW64EX8u9e8rsnypHMtaOWBOcT8cvwWOF
+      NAemh9uZ+E4ml7Yim9I+v9pmsdZl32RxveFWhMSWAIHbwlNSBG6HXO7qlV7NZnN9ydsb1gRv
+      VI5hfSpt3BL87rft5Tc/8Eisx7ib+eMv/yAyCd7g3/7823n3/WOcX6pTTau0yTA9dvMma7ci
+      tgRQDYuV185iOBleO30crTBBwdaQQR+vH7C2toKqgt8J0XIZRLuOmUnWBCfcHN1al+FMboLF
+      uQ6MbAJoBkKEVDMm3WyeUIF21yVr65imhSIDNNPEMnQ6XhfbtkkPaCF0ws7FuyzDhbRNo9FB
+      MrmtBTMjKcFff+5U7BI8Xc1GvvQxkeB1hBB8/dmTkUnwxnt2/74qe8a394m/IyQ4mzKRSnwS
+      fGh3hfFishdBnGQifA83EuDiUpOLS032T5Uik+GhJYDXbbFS72IaoBk2fq9NOlfCsQw+9dSL
+      sUrwb/zCOxh/OEmAOPlMDBK8wUd+/u38+GUZztsq9W7Aof2zWxpraNMvl1ZrTE6OE3gevu/j
+      uh5BMNjGqAk7l3UZ7pFOpeh0t77V6tASIJ9Jcf7CHLpl0ff7WJaJ5w9nm5yEnce6DDd45Yev
+      gLL103gkJfgbz8crwQ8e3MV0DFsYJRK8jhCCbzwXvQRvcP/eMXaPb2126I6Q4LQdnUBVi2kO
+      z7xeRo/zJEp4nZRtIJVoKsHXJsD5xQbnFxscmCoxUd6ey8V6JqwtL9ILYPJycUtKieu6OI6D
+      lJJWq0U2k8Hr97HfsIbg009HJ8HvenAPh2cei2SshM3z2a+8FJsEb/DR972dgl3lwlKdUspg
+      uelyz8HbW9QUawI0mw3cQOVMpw6qiZTgux1SKYe2K7C1gGYjS9vzyRghnnSYnUk6MyRsHsNK
+      EwYLOE6WS8fOjVYCFEpVCsUitXoNGfRp9QIyjoFUVFRTJWVIQnSkAlL0sc1kOnTC7eH12qzV
+      Gti6ft2cs80wkhL8d8+fJohozvdUJXvVbi9xOkAiwetsSHAQ0efrm21rdf/eKjNjtyfDO0KC
+      HUuPRILffs8kzgC33Ex4HccyInuQ8WbbWp2br3Nuvr6t93kACSBZXlzAcLLkMym43CHa933C
+      MMRxnOv+xx9/+QeRSPDHf+fJJAGGxOe+Gr8Eb/AHv/0k3dVLeFaZnNpmsa2zf2ZzO1IM5Arg
+      +x5SNTl58QxhqKPZBtJMQadOqVzh7Pl5SsUUxfIucpnrEyIh4Vbk8xlOr7Y4d+ZlRHp6tBLA
+      NC16Xg/dTKGpOqVqnlpX4FhFXM+nkM+RL2RxXTdJgIQt0ag3adY9ZvbMstzZvD8OIAEUquO7
+      rvvqm039D4KAD737PkQEEpxPx9ROLOGWfPBdRyJ5D+HWHb3zGYt0ZR/ly1sNz9zG2CMpwZap
+      E24xtB+5d5JUct8/dCxDI4ypEnwtzx2bB+Ad996+DA8sAZYX5gkUnYmx8uVG0gper4fhONfN
+      yPvMNiT4D377ySQBRoA/eeblgUnwBusyfBHPqtBaPEt+bIaJys37TA0sAQKpYAY9jp46jaFq
+      CK+DInXy42Uaq20cU+CTVIITtkchl+FUrUejVkNLl2FUEiDsu7SkTimTQtFMAkND0w0URWNy
+      apzayhJOUglO2Ca1RotWo0+pXEUEwS1fP7AEmNo9e9PvZzPrvTmDIOAX33P/lgUqn9leY96E
+      aPjnP34EEdHptZm9nWG9IW+qso/K1ObHHkkJNnQVTbn9BDg0XU42uR4RDF3b0nt4I8Jwc9NL
+      vnfsEgCP3Du1aRkeWAL0e01WO2DQB0WSTmcwTRNFUdZ79gPycmOsz37lpS1J8Eff9yNMVpLW
+      KqPAnw5Bgjf4+O88SWflIr5dwVu7SLo8xVjpxgugBpYAC4srdAOwdQ0UQbfj0m4sIdU0pqGR
+      yln4wmJ6PGlXmLB9ivkMp+oNLpy6yIyaGnYCSOxUCkOAquuoSojo9zHtHLphUypkWGqsUSkl
+      J39CNNQaTVqNkKmZsRvuCLTBSE6H/uaLZ7Ykwffuqd5yrW8yHTr+sYUQ/N8XTg+sEnwtj9+/
+      +01b7e+I6dCaqqLc5kr/wzOV5P5/hNBV5bbfwzcjVLitBPju0YsAPHpk+pYyPNAEkKFgfn6O
+      fGkM21w/dL/fp9PuUCwVrvzCPvfV25fgj77v7UkCjBB/+rUfDk2CN/jE71bprFzAt8p01+bw
+      pck9B6/eCmvgVwDf9+g2lzi/1CDULYy0gxX2WV1exMoUmNqVdIdOiI5iPsupep9dxQxrwfUb
+      IQ44ARRMwyQIFXZN7kKg0RMBtmqjqwrOFtZ0JiTcjFqjSbshaWRNds+UQIZXfX8kJfhbL569
+      bYG6d0+FqU00u0okOP6xhRB884XTA68EX8s7H5i5bmLkjpBgReGmj66u5dEj08kGeyOGqihX
+      CpvbR0FVb3+s77yyLsOP3ffmMjzQBGg1arQ9wUR1vVObDAV9ITF0jfXf1foP+SfPvHxbEnz4
+      t8pJAowYf/b14UvwBkdmq3SWz+M7VVqL57HzZfZMrS/SGmgCmKZBZ3GNi36XdqtLLpuiUeuw
+      /8ghavNzdHzYM3P96rGEhO1SLGQ5VWuzsLBCJlCGkwBBEGBn0uTTJtlMHt00yGZyrC6vous6
+      BSc1yHAS7iJqLZfQC5mcrOIUXu8TNZISvLDawDA3v563nHPQtc1JUiLB8Y8thGBuuYZpRdPg
+      IBQCVdt6VbmSc9Aunx8DkWC320G3U+hbEBeAp79zim5/c3n57rftZbx4/fPdhOHyle+dpuNH
+      89kahnJLEvxGsimLDz/x0HVfjyUBvE6TlZbL1FiJTruNppsYukoQCqSEteVlUmmHiwvLzM7M
+      gBSYdopQCAxD57tHL21agg/PVHhg3/itX5gwUJ49NjcyEgxQLaT48BMP8sr3v01p+gBz515j
+      +tB9cSSAZGmthhdqjKdDVloh9blzjFVy+JZGc7VJ3jFZ832yuQxry3N0XAUR9pndu4/kWU5C
+      fChMjFfo6zY6Hqv1dgwJIGFqZhYpJZptoq5eoDxWIpCSjGVjj1lkHAupqOi6jhQCo1bDyU6Q
+      TdsEm1jHmZCwNUKanQBDdXHyY+zdXY1fgjeGVzZZFAmCgMXVJqa1ubW9Gce8rV4wiQTHP7YQ
+      gvnlOpYdTWMyIQTaNiQYQFUVyrnU4CvBmz3x38iX/vEEnf6tX/crP/XWpPntiPL0d0/RjkiC
+      ZShRtinBG2Qd4yoZjj0BWssLrPgwXswiUSEMqNUbFEtlTF2jH/QRIegqqLqJpip879jcpiT4
+      g+86Qomkl+go8tzx0ZLgDSp5hw8/8VbOnDhJu9eLPwGE3ydUTJZXVkAEeKGCoSqszi+iawod
+      TcFGQQqfXl9l/97b6eyYkLAVFDyvh+1Y8SdAqlQh4zh0amsIVMYcB7/XJgyh1ekxUSmjS0m7
+      1SCdT57nJwwAGdDpuFQKldGsBC+tNTGtWwtUIWNvugL8xvETCY53bCEECyt1LDua29MoJHgD
+      BUkx64z2dOgvfPvEDauIv/JTb6WcT+YL7QSe+s5JWl5EEizllh6m3Hiw9T/yGZtfffKhASSA
+      lBw7epQDhw/Sc/sQ+BiWRafTQ9U0Uvb6CjFF9qk3u4xVyzz7JhL8wXcdoXyDQySMHs8dnx9J
+      Cd5gvJjmV594S/wJ0HebdLsdLpw9Q+hUMWSb/oVlQruMqqjMSZeMboBmoKsjeUFKuFNRlPgT
+      IMTgLQ8/jNusY6SLtNZ8zJn9aPp6oavf7+ELIPAw7O1te5+QcFuEYjQleLnWwjSvrwTntyC9
+      Nxo/keB4xxZCsLjawNrEg4zNjheVBIeXT3ddUylmndGU4L/9h2N0rlGAlGXwkfe9fTgBJdw2
+      X/z2iQglOIysyRYbn/eXpXpwzXEXFtAU0J00lqagajp+P8BQoR8q6KpEMyw0VeG54/PXSXA+
+      bSUJsIN4/sRoS/AGA0sANQxoBQpabxVFClAN1pZWyU5UsBSQgU83qQQnDJiBJUB5rILW6mMb
+      Cm6vg1Q01AmdQqWIhqTdTCrBCYNnJCV4pda6rhKsKArF7PalKpHg+McWQrC01sCKaE1wtBIc
+      osAVpxhJCf7rbx27qhJ8aKbMzz1+eIgRJdwun/+H4yNZCV7/vFc2HDieBAi8Nufna1QrRUQo
+      0RWJVHWUMEBVNfqhxFQhVFSWllcoF4voGqjGeo/Q509cLcEilEkC7DC+f3Lh7pVgv90gW5mg
+      UZtHhKCooIQhoapDKJAohIGHrptoqkZtbRUVkUhwwsCJJQGc0gT1S3Ok0hn6IeTS6/eCrUYd
+      w0wRSIVMqooMfGptl0KpSLfTJG0mEpwwWEZSglfr7avWBJu6RtqJZvvTRILjH1sIwfJac6TW
+      BG9w7Rr1kZTg//PNo3S81/u4/6snHoosARIGw9986xgtL7z1CzdBpBJ8+c+N0QaWACJwOX9+
+      AUeDfjrPysXXKKQsqjOznD51moxjM7ZrfYPj718jwf/i3fdDflCRJkTBC6d2hgTHc62+AcJr
+      Y+eqOKZFr7NGX6hYqRQXTp/GSqXJZVO0Wu1BhZOQAAzwCmCkSiiNOaSTZSKdYrw8gamppLMF
+      dF2j1WiQySUSnDBYRlKC1xrtqyrB2ZSJFpFYJhIc/9hCCFZqzZFcEyzDEJQRrwT/5d+/SucN
+      VcQPP/kQlWQt8I7ir755lJY7gpXgyxqsEOdTICk5+sor7Dt0EEWBpaUVCoUCXs8llXLodLvo
+      poWhrmfkarNLpZBGNWwMTeWFkwtXSfCH3pNI8E7jxVOLO0KC45kK4TZxPZdTR09QrGZZaWuk
+      1VV80+HCqQsUCzaa6yKFT6vlkikVuHRxjkyhxFilFEdICQk3JJYECDF54G0P02vUqLc67Jss
+      EAQCej32H9iNroIiWW+GlSvT9z0ylSJqUglOGDAjKcG1ZucqCc44RiLB7CwJXq23RleCAWWU
+      G2P9z2+8cqUS/OEnH0JLb65VesLo8L///lVabjSV4FDK29o3+mYMrRJ8Lb7f5LUzy6SLOdKO
+      g20ZKCiomsqLp16X4A/9xAPDCjFhG/zg9F0swZtBSkHP7ZPq+5y5NEc+Z2LlJhgvZYcVUsJd
+      yNASwDAyHL43Rxh0QdXI57NE1P0xIWHTjKQE15udK1NpU3Z0ArwxfiLB8Y4thGCt3sJ2Rk+C
+      w3D9dN/YdnUkJfjPv/7DK9vr/NqTD1EtJI9Hdxr/6+9eoTmCa4Jja4x1/txp0rkSuqYgUdEU
+      Sa/ZRMnmaK+uUq5UEaEk5VggJfMLc2TzJRxTI5Aqoe9iOBksQ+MHpxevSPAvJRK8I3npzNLd
+      JcFBIADJytJ5tNQMil9D+oJcKY9p59Bln/Nnz0GuQlYLUVWNZqNOV1ORUqAoJprbZ2ysElVI
+      CQm3JLIEmJzejWWZ2KaGbmZo1nycSgrXk5han15gUBwbx0459H2BpQOGjS4FAQrOJrdFTUiI
+      kpGU4Ear+7oEW8YVYYlq/ESC4x1bCEGt0cJ2opnBG60ED3if4K3wp197mbYXkrIM/t0HHx12
+      OAlb4C++8QrNiCrBcWyRRJyNsW7G6tI8XqghAxcrlcNrr2JnK6wuL5HO5hivlnnpsgTnUslt
+      0U7l5R0iwQNbE7xBt+eza7xKICTlYpZGs8PqyhKu6+JE9Nw4IWGzDPwKMDFR5eLcAuVinsXl
+      GvsOHkaKAEU1sG2TIAgGHVLCXcxISnCz3cWybBRFIWUbkY+fSHC8YwshqDfb2CM4HXpjiyR1
+      lBtjfe6rL9H2JP/6vW+LPAESBsOffe1lmiO4JniwWyRJwfJqg3zGoecLEB6uH5DJZPE8D8sy
+      6HkBhqagKaCZDoau8vKZJZabPr/8k0kVeKfyw7PLO0KCY04ASRAI5ubmUAxrvU26lKzMN3G9
+      Dl29SDWj0+n30RRJxyfpDp0wUOJNAEVF+B1yhSJ+IClcbnwl+h6NZpuJfAlLVwjDcL07dCHZ
+      JzhhsIykBLfaXSzbwTb1SKvAG+MnEhzv2EIIGs32aFaCd8IWSZ/9yku0vJBff+/DjBWTqdA7
+      kT955uWRrARf48BDSgDhc2m5jqFCs17DsB18z2NichrHMnj57LoE/8t/+pahhJewfV45tzMk
+      eOCV4A2CQNDv+4RhSD+QFPMZGs3WsMJJuEsZzhVANcjYKpqZRZUCI10g6LXJ5wtDCSfh7mUk
+      Jbjd6WHZNpaRSPAb2VES3OpENrfrrtsi6Y+//CLT42U+8K4jww4lYYt87qs/oNmLSoJfl9Zt
+      j3X5z6E1xvK7K5yZ91Ha8yj5KrlUmpXFOWanK1yoSQ7uHuOHZ5dxg6RJyk7m1XMriQTfEAm+
+      5xKGkn4QoCgKGVvjtcUWzkhejxLuZAZ+yul2jn0zNjAGuk7GsXGzDv1+gKYnE98SBstoSnC3
+      RzqVwtCjEZ9rx08kON6xhRA02x2cEawE74gtkj791ItMj5f44I/fN+xQErbIZ74cpQTvtC2S
+      NsHpE8coVMZpNeoUyiW6jSaKmaJazvPKuWU8kUjwTuboa4kE3xQpJcg+mm5Tr9dYWljAStYE
+      JwyYoV0BMtkMoWKRsl0Uo8TE2C6ESNYDJwyWkZTgTs8l5TiJBF/DTpLgVruLk4pKggM0LZrY
+      dsQWSX/2zMt85P2PDTuMhG3w6adfpNET0QwWZSn4GgaSAGHQZ7XZotduUSrkCaRKyrYJhM/a
+      3ByulWWskEbXTUxD5+TF1UGElRAjx87vDAke0BVAEooQKSW1RgtkyPJci0BxGC+myZUm6K3M
+      oZopzHyyRVLC4BhIAiiqjtdtkS+Nock+IRqhhL27xlhcrjGuKYS2jWYkrRATBstQJPjaKalv
+      JAgCeq5HNhPPUshEguMfWwhBu9MlFZEEB0KgR9odWhnuFkm3qup97qsv8dFEgvs5nh0AAAV0
+      SURBVHc0n/rSC9SjqgQjr1RuoxhtnRgT4NKFc7g9QXVqHCkgDHqcOnEGxVDZM7sfyzQIA0Eo
+      AkzbQkiFfq+Dlc7jWDqnEgne8Ry7sHr3SnAYhrQ9l1y7xcJynVzWYmpmN1KRNGur2KkUfs9F
+      UaC7IsjnUiB1+s0GTrUcR0gJCTcklgQYm5hiYlzQ7LqMT4yRTaeu3Bf3MyncQFLM5Wi2OpTK
+      Dl4gyMV0z5+QcDNGshLsuh6ZRIKvYydJcKfbi0yCo6wED3+LJCnpCwGXp7jKUKBoJqLfQ0gN
+      09D47Fd+wEd/4Z0DDy0hOj75xe9Tj6gSfEdtkQSwML+AooCmawReF93K4LoeU5O7ADh1aW0Y
+      YSVEyPEdIsGKXId2uz2wg77ZXZeiKAghuLDS4YEDU7EcO8rVRdcShiGKokT3aXUNccYe5dhC
+      CF46dQlFMyMZLwzDyG4rr61BjaQD+L4f2f3jtUT5y7yWmxX4oiDO2KMcWwiB67qk09F4XJwJ
+      MJKzQeMkrhMI4jvxN4gz9jjH3i5RxnbtezSSCbA4d5E+BgcP7I2k/hd6HY6fm6OcS1Nrd7AM
+      k34QciCC8VuNFeodiXAbqIaJ3/PQdJUg6FOe3Esps435TWHAsZNnGS9lqfcEti5pdX0sDULN
+      ZO/u6W3FXltbYa3RAeFi2TadtoehqQgZML77EDl76yfe0vwlfHQOHdi35d9xGHicOnuRSiHN
+      aq3JzP6D2NrW37G1lSUa7Q5hP8DOFpiaqA5vSeTNCKSCY2pEdW8mNQNHE8wv1ykVs3RcQcrQ
+      iOIZRTZfQFdAN20IutjZEu1WnWq5RLe7TQlUdQq5DHYqRa9eo+WHpCwdNBOV7U8zCHyPYrGE
+      5WQQXpNMYZxabY1dYwU6vf62xu6HkDb1bb2Hqm6Ry6Rw/YBy3sHtb++M8D2XYrGAlS4gfBcY
+      0StApZQnUMzIslNRFHQ7w6HpMvV6i/27x2i7QSQ/fKfVBgWyaQfFKNPvNijf8wD11VV2TWxv
+      arcUfUIZ4voBuUqFSiFDqxdg65JQiUYwu90uadvAKB2i21jh/oceYmV5lcld25uZWy0Vtv0e
+      isBHhCGFQoFm22XC2v4Z0XUFKSPELk0Ad6EEJ8RP1BIcJyN5C5SQMCiSBEi4qxlJBxhJhM9f
+      /eWfs+8tjyO9NogudnGKfquO329z8P5HWbt0ktNnTjO55x5CIVi4eJKpmf2k0g6trk/eguWF
+      BcL8NA/Mlvj801/jkR95B1I1sHtLfPuVs+w9fB+GqtCsLVCtjBN6HTLFMdwgZCID33rhFKqu
+      8sChfXhCZc/0rmH/ZobOpdOvcmqxA6HH/qlxsHLU15Yp5LMI1cRrrpEvlbhwcR7DTjGWt5Ga
+      w8rSHNrHPvaxjw37B3gjYRgihMAwRqxRrqohvA4p08Dve5y5tMa+PZO8dvJl5puC/ftnOHn8
+      NcywzmIzpNdto1s2th5y/vwqYd9lpd1mtpzGKM1w8eRLmJk8586dBUUhq4UsdBX8ThuCDp4A
+      r7FARxRYunQGzw/JqB5aZT+KW+fcudcQIUxN7opsqUhUSCkJggDTjEbUb8WFkyfYff+D1Jfn
+      CHyXU2dO4/dcev2A5vIcFxZXWZi7gOhr9F2fU5fOIbsNuoFMJPh26LQaWE6K48dPsHd2NwtL
+      a/Q6TaoTk5SKJS6ePYmdzaECS2stxgo2HhYZy0TVFLqtGpqdpdnqMDNe4NiZS8yMFVjpBOwZ
+      KyDNFGGvwYWVNhPlPABri3OkCyXWGj0OH9jDiVdfIlOdJq32WWr6HNy3e+QSYNASHAY+r7x6
+      jF0zu+nUltGdLLWV9StAqDt4jRUypSq2aaIoCr1OHT9cf8ScJEBC5Oykp0D/H8ler+MLB409
+      AAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='LOD — comparaison' width='192'>
+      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
+      TkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
