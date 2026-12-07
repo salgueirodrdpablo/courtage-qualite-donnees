@@ -551,7 +551,10 @@ def main():
     if ancien is not None and len(ancien):
         ancien["date_mesure"] = pd.to_datetime(ancien["date_mesure"], errors="coerce")
         ancien = ancien[ancien["date_mesure"] != pd.Timestamp(date.today())]
-        point = pd.concat([ancien, point], ignore_index=True)
+        # rejouer le même jour vide « ancien » : on ne concatène pas un tableau
+        # vide (FutureWarning de pandas sur les colonnes tout-NA)
+        if len(ancien):
+            point = pd.concat([ancien, point], ignore_index=True)
     point["clients"] = pd.to_numeric(point["clients"], errors="coerce").fillna(0).astype(int)
     point["date_mesure"] = point["date_mesure"].dt.date
     point.to_excel(hist_f, sheet_name="historique", index=False)
