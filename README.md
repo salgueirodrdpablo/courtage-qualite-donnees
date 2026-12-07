@@ -84,20 +84,22 @@ python scripts\fictif\demo.py      # toute la chaîne, ~1 min
 python -m pytest                   # 8 tests
 ```
 
-`run_pipeline.py --fictif` remplace l'extraction par `fictif/generer_extraction.py`, qui produit les **15 objets avec exactement les colonnes de l'extraction réelle** et y injecte les défauts rencontrés (doublons, mineurs actifs, marqueurs 2090+, rafales de clôture, chaînes NR, tâches de famille). Pour que la courbe « Santé des données » ait une histoire, fictif/generer_historique.py ajoute dix mesures antérieures simulées (marquées comme telles) qui suivent le déroulé réel du stage. Résultats dans `reports/` ; Tableau lit `reports/modele/`.
+`run_pipeline.py --fictif` remplace l'extraction par `fictif/generer_extraction.py`, qui produit les **15 objets avec exactement les colonnes de l'extraction réelle** et y injecte les défauts rencontrés (doublons, mineurs actifs, marqueurs 2090+, rafales de clôture, chaînes NR, tâches de famille). Pour que la courbe « Santé des données » ait une histoire, `fictif/generer_historique.py` ajoute dix mesures antérieures **simulées** (marquées comme telles) qui suivent le déroulé réel du stage. Résultats dans `reports/` ; Tableau lit `reports/modele/`.
 
 <details><summary>Extrait de console (base fictive)</summary>
 
 ```
 ▶ [6] Contrôles qualité
     ALERTE  Q07   292 — Doublons de comptes
-    ALERTE  Q12   163 — Comptes sans police, ni sur eux ni sur un compte lié
-    ALERTE  Q18   701 — Clients du périmètre sans aucune échéance ouverte
+    ALERTE  Q12   171 — Comptes sans police, ni sur eux ni sur un compte lié
+    ALERTE  Q18   621 — Clients du périmètre sans aucune échéance ouverte
+▶ [8] Modèle en étoile
+    candidates à clore 284 ; équipement : 2.28 familles par client équipé
 Statut de suivi × priorité      P1   P2   P3     —
-Planifié                         0    0    0   802
-En retard                      107   26  276     0
-Sans suivi                      61   20  163     0
-Injoignable (2 tours de NR)      0    0    0     7
+Planifié                         0    0    0   800
+En retard                      137   42  293     0
+Sans suivi                      58   19  108     0
+Injoignable (2 tours de NR)      0    0    0    11
 ```
 </details>
 

@@ -129,7 +129,7 @@ FAMILLE_VIDE = "Non renseigné"
 TRANCHES_EQUIPEMENT = {0: "0 famille", 1: "1 famille", 2: "2 familles",
                        3: "3 familles"}      # au-delà : « 4 familles et + »
 NON_CLASSE = ("Non classé", "P?")
-STATUTS_NOTE_A_CLORE = {"Ne_pas_contacter", "Résilié", "Disqualifiie"}
+STATUTS_NOTE_A_CLORE = {"Ne_pas_contacter", "Résilié", "Disqualifié"}
 CATEGORIE_NOTE = "Note (pas une tâche)"
 CATEGORIE_RELANCE = "Relance automatique"
 CATEGORIE_APPEL_MANQUE = "Appel manqué"
@@ -424,7 +424,7 @@ def fait_taches(conn, clients, courtiers, polices, regles_tache, ref):
     note = f["categorie"] == CATEGORIE_NOTE
     f["note_a_clore"] = (note & statut.isin(STATUTS_NOTE_A_CLORE)).astype(int)
     f["note_a_revoir"] = (note & ~statut.isin(STATUTS_NOTE_A_CLORE)).astype(int)
-    f["compte_disqualifie"] = (statut == "Disqualifiie").astype(int)
+    f["compte_disqualifie"] = (statut == "Disqualifié").astype(int)
     f["appel_manque_ancien"] = ((f["categorie"] == CATEGORIE_APPEL_MANQUE)
                                 & (f["retard_jours"] > JOURS_APPEL_MANQUE)
                                 ).astype(int)

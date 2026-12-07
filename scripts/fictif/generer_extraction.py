@@ -56,9 +56,12 @@ METIERS = ["Atelier", "Cabinet", "Garage", "Boulangerie", "Fiduciaire", "Menuise
 VILLES = [(str(npa), f"Ville-{npa}") for npa in range(1000, 2900, 47)]   # ~40 localités fictives
 COMPAGNIES = ["Allianz", "AXA", "Baloise", "Generali", "Helvetia", "Mobilière", "Swiss Life",
               "Vaudoise", "Zurich", "CSS", "Groupe Mutuel", "Helsana"]
-PRODUITS = [("LAMal", 22), ("LCA complémentaire", 14), ("Ménage RC", 18), ("Auto", 14),
-            ("Vie 3A", 12), ("3A Bancaire", 4), ("Protection juridique", 8), ("LPP", 3),
-            ("RC Entreprise", 5)]
+# Noms de produits tels que data/correspondance_produits.csv les classe :
+# chacune des familles d'équipement est représentée.
+PRODUITS = [("LAMal", 20), ("LCA complémentaire", 13), ("Ménage RC privée", 16), ("Voiture", 11),
+            ("Moto", 2), ("Protection juridique", 7), ("Vie 3A", 10), ("3A Bancaire", 3),
+            ("Vie 3B", 5), ("Bâtiment", 3), ("Garantie de loyer", 2), ("Assurance voyage", 3),
+            ("Assurance animaux", 1), ("Placement Whisky", 1), ("LPP", 2), ("RC Pro", 3)]
 STATUTS = [("Actif", 58), ("En négociation", 8), ("Résilié", 13), ("Disqualifié", 8),
            ("Ne_pas_contacter", 5), ("À l'étranger", 2), ("", 2)]
 DEPARTEMENTS = [("Alpha Privé", 40), ("Alpha Med", 14), ("Alpha Med Pro", 8), ("Alpha Pro", 10),
@@ -274,7 +277,7 @@ def generer(n_comptes=N_COMPTES, graine=GRAINE, ref=None):
         s = a["Statut_du_Compte__c"]
         if s in ("Actif", "Résilié", "Ne_pas_contacter", "À l'étranger") and \
                 not (s == "Actif" and r.random() < 0.18):        # actif sans police saisie
-            for _ in range(r.choice([1, 1, 2, 2, 3, 4])):
+            for _ in range(r.choice([1, 2, 2, 3, 3, 4, 5])):
                 police(a, active=s == "Actif" and r.random() < 0.9)
     for p in echantillon(polices, 30):
         p["N_de_Police__c"] = None
@@ -334,6 +337,7 @@ def generer(n_comptes=N_COMPTES, graine=GRAINE, ref=None):
         taches.append(t)
         return t
 
+    vrais_comptes = [c for c in comptes if "FAKE" in c["Id"] and c.get("Departement__pc") != "Test"]
     polices_de = {}
     for p in polices:
         polices_de.setdefault(p["Account__c"], []).append(p)
@@ -391,6 +395,22 @@ def generer(n_comptes=N_COMPTES, graine=GRAINE, ref=None):
             if r.random() < 0.06:
                 tache(None, "Contrôle Qualité police", d(r.randint(-200, 200)), False,
                       WhatId=p["Id"], WhoId=None)
+
+    # tâches sans objet, que le modèle en étoile doit proposer de clore
+    # (relance automatique redondante, appel manqué ancien, doublon,
+    # tâche ouverte sur un compte disqualifié)
+    tech = users[-1]["Id"]
+    for a in echantillon([c for c in vrais_comptes if c.get("Statut_du_Compte__c") == "Actif"], 160):
+        tache(a["Id"], "Client non suivi depuis 1 an", d(-r.randint(150, 220)), False, owner=tech)
+    for a in echantillon(vrais_comptes, 70):
+        tache(a["Id"], f"Voicemail from +41 7{r.randint(6, 9)} xxx xx xx", d(-r.randint(31, 300)), False,
+              owner=telephoniste)
+    for t in echantillon([t for t in taches if not t["IsClosed"] and t["AccountId"]
+                          and t["ActivityDate"] and t["ActivityDate"] < "2090"], 60):
+        tache(t["AccountId"], t["Subject"], date.fromisoformat(t["ActivityDate"]) + timedelta(days=r.randint(0, 20)),
+              False)
+    for a in echantillon([c for c in vrais_comptes if c.get("Statut_du_Compte__c") == "Disqualifié"], 25):
+        tache(a["Id"], r.choice(["Relance offre", "Suivi Général"]), d(-r.randint(10, 400)), False)
 
     # tâches partagées avec un proche : WhoId de l'autre membre, ou TaskRelation
     for l in echantillon([l for l in partenaires if l["Main_Relation__c"] in ("Conjoint", "Concubin")], 150):
