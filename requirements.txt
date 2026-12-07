@@ -1,0 +1,13 @@
+# Cœur du pipeline
+pandas>=2.1
+numpy>=1.26
+openpyxl>=3.1
+# Connexion Salesforce (inutile en mode --fictif)
+simple-salesforce>=1.12
+python-dotenv>=1.0
+# Dédoublonnage probabiliste
+splink>=4.0
+# Exploration (profiling.py)
+ydata-profiling>=4.6
+# Tests
+pytest>=8.0

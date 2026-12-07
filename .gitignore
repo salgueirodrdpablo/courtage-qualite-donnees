@@ -1,0 +1,31 @@
+# Données, sorties et journaux : régénérables, jamais versionnés
+data/*
+!data/correspondance_*.csv
+backups/
+reports/
+logs/
+models/
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.log
+
+# Secrets
+.env
+*.key
+*.crt
+scripts/config_local.py
+
+# Tableau : seul le .twb (connexion + calculs, sans données) est versionné
+*.twbr
+*.twbx
+*.hyper
+*.tde
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
