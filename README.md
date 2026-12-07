@@ -98,4 +98,4 @@ sans échéance **2 780 → ~2 400** ; listes priorisées et charte qualité rem
 Python (pandas, splink, openpyxl), SQLite / SQL, Salesforce (SOQL, Data Loader), Tableau, Git, Notion.
 
 ---
-Pablo Salgueiro · [LinkedIn](https://www.linkedin.com/in/VOTRE-PROFIL) · licence MIT
+Pablo Salgueiro · [LinkedIn](https://www.linkedin.com/in/pablo-salgueiro-181230282/) · licence MIT
