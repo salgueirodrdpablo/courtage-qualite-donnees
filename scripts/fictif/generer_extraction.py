@@ -123,8 +123,10 @@ def generer(n_comptes=N_COMPTES, graine=GRAINE, ref=None):
     rt_personne, rt_entreprise = rt[0]["Id"], rt[1]["Id"]
     users = []
     for i, (role, actif) in enumerate([("Conseiller", True)] * 7 + [("Conseiller", False)] * 2
-                                      + [("Téléphoniste", True), ("Direction", True)], 1):
-        users.append({"Id": new("005"), "Name": f"{role} {i:02d}",
+                                      + [("Téléphoniste", True), ("Direction", True),
+                                         ("Utilisateur technique", True)], 1):
+        nom_u = role if role == "Utilisateur technique" else f"{role} {i:02d}"
+        users.append({"Id": new("005"), "Name": nom_u,
                       "Username": f"user{i:02d}@exemple-courtage.ch.fictif",
                       "Email": f"user{i:02d}@exemple-courtage.ch", "IsActive": actif, "_role": role})
     conseillers = [u["Id"] for u in users if u["_role"] == "Conseiller" and u["IsActive"]]

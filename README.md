@@ -25,6 +25,17 @@ Et des constats qui ont changé des décisions :
 - **La date de résiliation n'est remplie que sur 0,7 % des polices** → deux tableaux de bord (portefeuille, renouvellements) abandonnés plutôt que livrés faux.
 - **Équipement client** : 2,33 familles de produits par client équipé, 34 % de mono-police ; la protection juridique manque à ~70 % des clients ménage / santé → **~1 400 ventes croisées ciblées**.
 
+## Aperçu (tableaux de bord sur la base fictive)
+
+**Santé des données** — score, règles en alerte et évolution de chaque règle depuis la baseline (historique simulé)
+![Santé des données](docs/img/sante_donnees.png)
+
+**Pilotage des échéances** — matrice priorité × retard, tâches à clore sans perte, charge et couverture par conseiller
+![Pilotage des échéances](docs/img/pilotage_echeances.png)
+
+**Équipement client** — familles de produits détenues et matrice des ventes croisées
+![Équipement client](docs/img/equipement_client.png)
+
 ## Ce que j'ai construit
 
 ### 1. Un pipeline fiable, prouvé et rejouable
@@ -108,4 +119,4 @@ Injoignable (2 tours de NR)      0    0    0    11
 Python (pandas, splink, openpyxl, simple-salesforce, ydata-profiling) · SQLite / SQL · Salesforce (SOQL, OAuth JWT, Data Loader) · Tableau · Git · Notion · Scrum
 
 ---
-Pablo Salgueiro · [LinkedIn](https://www.linkedin.com/in/VOTRE-PROFIL) · licence MIT
+Pablo Salgueiro · [LinkedIn](https://www.linkedin.com/in/pablo-salgueiro-181230282/) · licence MIT
