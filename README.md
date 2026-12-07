@@ -81,10 +81,10 @@ python -m venv venv
 venv\Scripts\Activate.ps1          # macOS/Linux : source venv/bin/activate
 pip install -r requirements.txt
 python scripts\fictif\demo.py      # toute la chaîne, ~1 min
-python -m pytest                   # 7 tests
+python -m pytest                   # 8 tests
 ```
 
-`run_pipeline.py --fictif` remplace l'extraction par `fictif/generer_extraction.py`, qui produit les **15 objets avec exactement les colonnes de l'extraction réelle** et y injecte les défauts rencontrés (doublons, mineurs actifs, marqueurs 2090+, rafales de clôture, chaînes NR, tâches de famille). Résultats dans `reports/` ; Tableau lit `reports/modele/`.
+`run_pipeline.py --fictif` remplace l'extraction par `fictif/generer_extraction.py`, qui produit les **15 objets avec exactement les colonnes de l'extraction réelle** et y injecte les défauts rencontrés (doublons, mineurs actifs, marqueurs 2090+, rafales de clôture, chaînes NR, tâches de famille). Pour que la courbe « Santé des données » ait une histoire, fictif/generer_historique.py ajoute dix mesures antérieures simulées (marquées comme telles) qui suivent le déroulé réel du stage. Résultats dans `reports/` ; Tableau lit `reports/modele/`.
 
 <details><summary>Extrait de console (base fictive)</summary>
 

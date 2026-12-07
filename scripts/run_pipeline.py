@@ -296,6 +296,10 @@ def executer_pipeline(conn, depuis=1, sans_listes=False, historiser_qualite=True
             else:
                 quality_checks.historiser(synthese, conn, HORODATAGE)
                 log.info("    historique : point ajouté à fait_qualite")
+                if fictif:
+                    from fictif.generer_historique import completer
+                    n = completer(conn, synthese, HORODATAGE)
+                    log.info(f"    historique : {n} points antérieurs SIMULÉS (base fictive)")
 
             return synthese
         etape(6, "Contrôles qualité", _qualite, bloquante=False)

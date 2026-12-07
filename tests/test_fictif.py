@@ -77,3 +77,16 @@ def test_marqueurs_et_rafales_presents(donnees):
     minute = t["CompletedDateTime"].dropna().str[:16]
     assert minute.value_counts().max() >= 20
     assert t["Subject"].fillna("").map(lambda s: bool(re.match(r"NR\d", s))).sum() > 0
+
+
+def test_historique_simule_idempotent(conn):
+    from datetime import datetime
+    from fictif.generer_historique import JOURS, MARQUE, completer
+    synthese, _ = quality_checks.executer(conn)
+    quand = datetime(2026, 12, 7, 12, 0)
+    for _ in range(2):                      # rejouer ne duplique pas
+        completer(conn, synthese, quand)
+    h = pd.read_sql("SELECT execution, Commentaire FROM fait_qualite", conn)
+    simules = h[h["Commentaire"] == MARQUE]
+    assert simules["execution"].nunique() == len(JOURS)
+    assert len(simules) == len(JOURS) * len(synthese)
